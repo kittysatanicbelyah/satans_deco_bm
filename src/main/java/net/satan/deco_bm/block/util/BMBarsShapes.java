@@ -1,37 +1,12 @@
-package net.satan.deco_bm.block;
+package net.satan.deco_bm.block.util;
 
-import it.unimi.dsi.fastutil.objects.Object2IntMap;
-import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
-import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
-import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-public class ArchBMWaxedBarsBlock extends BMWaxedBarsBlock {
-    public final int archVar;
-    private final Object2IntMap<BlockState> stateToIndex = new Object2IntOpenHashMap<>();
-    protected final VoxelShape[] archCollisionShapeByIndex;
+public interface BMBarsShapes {
 
-
-public ArchBMWaxedBarsBlock(Properties properties, int archVariation) {
-    super(properties);
-    this.archVar = archVariation;
-    this.archCollisionShapeByIndex = archVar==0 ? this.makeArch() : archVar==1 ? this.makeArchAlt()
-    : archVar==2 ? this.makeReversedArch() : archVar==3 ? this.makeReversedArchAlt()
-    : archVar==4 ? this.makeStraightHorizontalBars()
-    : makeShapes(1,1, 16,16,16);
-}
-
-    @Override
-    public VoxelShape getCollisionShape(BlockState state, BlockGetter p_52358_, BlockPos p_52359_, CollisionContext p_52360_) {
-        return this.archCollisionShapeByIndex[this.getArchIndex(state)];
-    }
-
-    public VoxelShape[] makeArch() {
+    static VoxelShape[] makeArch() {
         VoxelShape post = Block.box(7, 0, 7, 9, 16, 9);
 
         VoxelShape east = Shapes.or(
@@ -64,7 +39,7 @@ public ArchBMWaxedBarsBlock(Properties properties, int archVariation) {
         };
     }
 
-    public VoxelShape[] makeArchAlt() {
+    static VoxelShape[] makeArchAlt() {
         VoxelShape post = Block.box(7, 0, 7, 9, 16, 9);
 
         VoxelShape east = Shapes.or(
@@ -97,7 +72,7 @@ public ArchBMWaxedBarsBlock(Properties properties, int archVariation) {
         };
     }
 
-    public VoxelShape[] makeReversedArch() {
+    static VoxelShape[] makeReversedArch() {
         VoxelShape post = Block.box(7, 0, 7, 9, 16, 9);
 
         VoxelShape east = Shapes.or(
@@ -130,7 +105,7 @@ public ArchBMWaxedBarsBlock(Properties properties, int archVariation) {
         };
     }
 
-    public VoxelShape[] makeReversedArchAlt() {
+    static VoxelShape[] makeReversedArchAlt() {
         VoxelShape post = Block.box(7, 0, 7, 9, 16, 9);
 
         VoxelShape east = Shapes.or(
@@ -163,7 +138,7 @@ public ArchBMWaxedBarsBlock(Properties properties, int archVariation) {
         };
     }
 
-    public VoxelShape[] makeStraightHorizontalBars() {
+    static VoxelShape[] makeStraightHorizontalBars() {
         VoxelShape post = Block.box(7, 0, 7, 9, 16, 9);
 
         VoxelShape east = Block.box(7, 2, 0, 9, 14, 9);
@@ -185,30 +160,4 @@ public ArchBMWaxedBarsBlock(Properties properties, int archVariation) {
         };
     }
 
-    public static int indexFor(Direction p_52344_) {
-        return 1 << p_52344_.get2DDataValue();
-    }
-
-    public int getArchIndex(BlockState p_52364_) {
-        return this.stateToIndex.computeIntIfAbsent(p_52364_, (p_52366_) -> {
-            int i = 0;
-            if (p_52366_.getValue(NORTH)) {
-                i |= indexFor(Direction.NORTH);
-            }
-
-            if (p_52366_.getValue(EAST)) {
-                i |= indexFor(Direction.EAST);
-            }
-
-            if (p_52366_.getValue(SOUTH)) {
-                i |= indexFor(Direction.SOUTH);
-            }
-
-            if (p_52366_.getValue(WEST)) {
-                i |= indexFor(Direction.WEST);
-            }
-
-            return i;
-        });
-    }
 }

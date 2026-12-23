@@ -840,420 +840,544 @@ public static final RegistryObject<Block> COPPER_BARS1 = registerBlock("copper_b
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_COPPER_BARS = registerBlock("waxed_copper_bars",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                     .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS1 = registerBlock("waxed_copper_bars1",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS2 = registerBlock("waxed_copper_bars2",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS3 = registerBlock("waxed_copper_bars3",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 0));
     public static final RegistryObject<Block> WAXED_COPPER_BARS4 = registerBlock("waxed_copper_bars4",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 1));
     public static final RegistryObject<Block> WAXED_COPPER_BARS5 = registerBlock("waxed_copper_bars5",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS6 = registerBlock("waxed_copper_bars6",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS7 = registerBlock("waxed_copper_bars7",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 2));
     public static final RegistryObject<Block> WAXED_COPPER_BARS8 = registerBlock("waxed_copper_bars8",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 3));
     public static final RegistryObject<Block> WAXED_COPPER_BARS9 = registerBlock("waxed_copper_bars9",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS10 = registerBlock("waxed_copper_bars10",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS11 = registerBlock("waxed_copper_bars11",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS12 = registerBlock("waxed_copper_bars12",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS13 = registerBlock("waxed_copper_bars13",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS14 = registerBlock("waxed_copper_bars14",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS15 = registerBlock("waxed_copper_bars15",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS16 = registerBlock("waxed_copper_bars16",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS17 = registerBlock("waxed_copper_bars17",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS18 = registerBlock("waxed_copper_bars18",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS19 = registerBlock("waxed_copper_bars19",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS20 = registerBlock("waxed_copper_bars20",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS21 = registerBlock("waxed_copper_bars21",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 4));
     public static final RegistryObject<Block> WAXED_COPPER_BARS22 = registerBlock("waxed_copper_bars22",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS23 = registerBlock("waxed_copper_bars23",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS24 = registerBlock("waxed_copper_bars24",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS26 = registerBlock("waxed_copper_bars26",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS27 = registerBlock("waxed_copper_bars27",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS28 = registerBlock("waxed_copper_bars28",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_COPPER_BARS30 = registerBlock("waxed_copper_bars30",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_COPPER_BARS33 = registerBlock("waxed_copper_bars33",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_BARS34 = registerBlock("waxed_copper_bars34",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.UNAFFECTED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS = registerBlock("waxed_exposed_copper_bars",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS1 = registerBlock("waxed_exposed_copper_bars1",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS2 = registerBlock("waxed_exposed_copper_bars2",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS3 = registerBlock("waxed_exposed_copper_bars3",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 0));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS4 = registerBlock("waxed_exposed_copper_bars4",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F),1 ));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS5 = registerBlock("waxed_exposed_copper_bars5",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS6 = registerBlock("waxed_exposed_copper_bars6",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS7 = registerBlock("waxed_exposed_copper_bars7",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 2));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS8 = registerBlock("waxed_exposed_copper_bars8",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 3));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS9 = registerBlock("waxed_exposed_copper_bars9",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS10 = registerBlock("waxed_exposed_copper_bars10",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS11 = registerBlock("waxed_exposed_copper_bars11",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS12 = registerBlock("waxed_exposed_copper_bars12",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS13 = registerBlock("waxed_exposed_copper_bars13",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS14 = registerBlock("waxed_exposed_copper_bars14",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS15 = registerBlock("waxed_exposed_copper_bars15",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS16 = registerBlock("waxed_exposed_copper_bars16",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS17 = registerBlock("waxed_exposed_copper_bars17",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS18 = registerBlock("waxed_exposed_copper_bars18",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS19 = registerBlock("waxed_exposed_copper_bars19",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS20 = registerBlock("waxed_exposed_copper_bars20",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS21 = registerBlock("waxed_exposed_copper_bars21",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 4));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS22 = registerBlock("waxed_exposed_copper_bars22",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS23 = registerBlock("waxed_exposed_copper_bars23",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS24 = registerBlock("waxed_exposed_copper_bars24",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS26 = registerBlock("waxed_exposed_copper_bars26",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS27 = registerBlock("waxed_exposed_copper_bars27",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS28 = registerBlock("waxed_exposed_copper_bars28",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS30 = registerBlock("waxed_exposed_copper_bars30",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS33 = registerBlock("waxed_exposed_copper_bars33",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_BARS34 = registerBlock("waxed_exposed_copper_bars34",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.EXPOSED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS = registerBlock("waxed_weathered_copper_bars",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS1 = registerBlock("waxed_weathered_copper_bars1",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS2 = registerBlock("waxed_weathered_copper_bars2",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS3 = registerBlock("waxed_weathered_copper_bars3",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 0));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS4 = registerBlock("waxed_weathered_copper_bars4",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 1));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS5 = registerBlock("waxed_weathered_copper_bars5",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS6 = registerBlock("waxed_weathered_copper_bars6",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS7 = registerBlock("waxed_weathered_copper_bars7",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 2));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS8 = registerBlock("waxed_weathered_copper_bars8",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 3));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS9 = registerBlock("waxed_weathered_copper_bars9",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS10 = registerBlock("waxed_weathered_copper_bars10",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS11 = registerBlock("waxed_weathered_copper_bars11",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS12 = registerBlock("waxed_weathered_copper_bars12",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS13 = registerBlock("waxed_weathered_copper_bars13",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS14 = registerBlock("waxed_weathered_copper_bars14",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS15 = registerBlock("waxed_weathered_copper_bars15",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS16 = registerBlock("waxed_weathered_copper_bars16",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS17 = registerBlock("waxed_weathered_copper_bars17",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS18 = registerBlock("waxed_weathered_copper_bars18",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS19 = registerBlock("waxed_weathered_copper_bars19",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS20 = registerBlock("waxed_weathered_copper_bars20",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS21 = registerBlock("waxed_weathered_copper_bars21",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 4));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS22 = registerBlock("waxed_weathered_copper_bars22",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS23 = registerBlock("waxed_weathered_copper_bars23",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS24 = registerBlock("waxed_weathered_copper_bars24",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS26 = registerBlock("waxed_weathered_copper_bars26",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS27 = registerBlock("waxed_weathered_copper_bars27",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS28 = registerBlock("waxed_weathered_copper_bars28",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS30 = registerBlock("waxed_weathered_copper_bars30",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS33 = registerBlock("waxed_weathered_copper_bars33",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_BARS34 = registerBlock("waxed_weathered_copper_bars34",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.WEATHERED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS = registerBlock("waxed_oxidized_copper_bars",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS1 = registerBlock("waxed_oxidized_copper_bars1",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS2 = registerBlock("waxed_oxidized_copper_bars2",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS3 = registerBlock("waxed_oxidized_copper_bars3",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 0));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS4 = registerBlock("waxed_oxidized_copper_bars4",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 1));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS5 = registerBlock("waxed_oxidized_copper_bars5",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS6 = registerBlock("waxed_oxidized_copper_bars6",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS7 = registerBlock("waxed_oxidized_copper_bars7",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 2));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS8 = registerBlock("waxed_oxidized_copper_bars8",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 3));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS9 = registerBlock("waxed_oxidized_copper_bars9",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS10 = registerBlock("waxed_oxidized_copper_bars10",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS11 = registerBlock("waxed_oxidized_copper_bars11",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS12 = registerBlock("waxed_oxidized_copper_bars12",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS13 = registerBlock("waxed_oxidized_copper_bars13",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS14 = registerBlock("waxed_oxidized_copper_bars14",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS15 = registerBlock("waxed_oxidized_copper_bars15",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS16 = registerBlock("waxed_oxidized_copper_bars16",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS17 = registerBlock("waxed_oxidized_copper_bars17",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS18 = registerBlock("waxed_oxidized_copper_bars18",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS19 = registerBlock("waxed_oxidized_copper_bars19",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS20 = registerBlock("waxed_oxidized_copper_bars20",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS21 = registerBlock("waxed_oxidized_copper_bars21",
-            () -> new ArchBMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new ArchBMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F), 4));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS22 = registerBlock("waxed_oxidized_copper_bars22",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS23 = registerBlock("waxed_oxidized_copper_bars23",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS24 = registerBlock("waxed_oxidized_copper_bars24",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
    public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS26 = registerBlock("waxed_oxidized_copper_bars26",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS27 = registerBlock("waxed_oxidized_copper_bars27",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS28 = registerBlock("waxed_oxidized_copper_bars28",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS30 = registerBlock("waxed_oxidized_copper_bars30",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS33 = registerBlock("waxed_oxidized_copper_bars33",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_BARS34 = registerBlock("waxed_oxidized_copper_bars34",
-            () -> new BMWaxedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperBarsBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     //panels
     public static final RegistryObject<Block> IRON_PANEL1 = registerBlock("iron_panel1",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
     public static final RegistryObject<Block> IRON_PANEL2 = registerBlock("iron_panel2",
             () -> new TemplatePanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
     public static final RegistryObject<Block> IRON_PANEL3 = registerBlock("iron_panel3",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
 
     public static final RegistryObject<Block> GOLD_PANEL1 = registerBlock("gold_panel1",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 6.0F)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> GOLD_PANEL2 = registerBlock("gold_panel2",
             () -> new TemplatePanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> GOLD_PANEL3 = registerBlock("gold_panel3",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 6.0F)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> EMERALD_PANEL1 = registerBlock("emerald_panel1",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
     public static final RegistryObject<Block> EMERALD_PANEL2 = registerBlock("emerald_panel2",
             () -> new TemplatePanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
     public static final RegistryObject<Block> EMERALD_PANEL3 = registerBlock("emerald_panel3",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
 
     public static final RegistryObject<Block> DARKMETAL_PANEL1 = registerBlock("darkmetal_panel1",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(2.0F, 6.0F)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(2.0F, 6.0F)));
     public static final RegistryObject<Block> DARKMETAL_PANEL2 = registerBlock("darkmetal_panel2",
             () -> new TemplatePanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(2.0F, 6.0F)));
     public static final RegistryObject<Block> DARKMETAL_PANEL3 = registerBlock("darkmetal_panel3",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(2.0F, 6.0F)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(2.0F, 6.0F)));
 
     public static final RegistryObject<Block> CLOUD_PANEL1 = registerBlock("cloud_panel1",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 3.0F)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 3.0F)));
     public static final RegistryObject<Block> CLOUD_PANEL2 = registerBlock("cloud_panel2",
             () -> new TemplatePanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 3.0F)));
     public static final RegistryObject<Block> CLOUD_PANEL3 = registerBlock("cloud_panel3",
-            () -> new PanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 3.0F)));
+            () -> new TemplatePanelBlock((byte) 1, BlockBehaviour.Properties.copy(Blocks.IRON_BARS).strength(3.0F, 3.0F)));
 
     //copper panels
     public static final RegistryObject<Block> COPPER_PANEL1 = registerBlock("copper_panel1",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.UNAFFECTED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.UNAFFECTED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> COPPER_PANEL2 = registerBlock("copper_panel2",
@@ -1261,12 +1385,12 @@ public static final RegistryObject<Block> COPPER_BARS1 = registerBlock("copper_b
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> COPPER_PANEL3 = registerBlock("copper_panel3",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.UNAFFECTED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.UNAFFECTED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> EXPOSED_COPPER_PANEL1 = registerBlock("exposed_copper_panel1",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.EXPOSED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.EXPOSED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> EXPOSED_COPPER_PANEL2 = registerBlock("exposed_copper_panel2",
@@ -1274,12 +1398,12 @@ public static final RegistryObject<Block> COPPER_BARS1 = registerBlock("copper_b
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> EXPOSED_COPPER_PANEL3 = registerBlock("exposed_copper_panel3",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.EXPOSED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.EXPOSED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WEATHERED_COPPER_PANEL1 = registerBlock("weathered_copper_panel1",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.WEATHERED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.WEATHERED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WEATHERED_COPPER_PANEL2 = registerBlock("weathered_copper_panel2",
@@ -1287,12 +1411,12 @@ public static final RegistryObject<Block> COPPER_BARS1 = registerBlock("copper_b
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WEATHERED_COPPER_PANEL3 = registerBlock("weathered_copper_panel3",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.WEATHERED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.WEATHERED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> OXIDIZED_COPPER_PANEL1 = registerBlock("oxidized_copper_panel1",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.OXIDIZED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.OXIDIZED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> OXIDIZED_COPPER_PANEL2 = registerBlock("oxidized_copper_panel2",
@@ -1300,48 +1424,60 @@ public static final RegistryObject<Block> COPPER_BARS1 = registerBlock("copper_b
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> OXIDIZED_COPPER_PANEL3 = registerBlock("oxidized_copper_panel3",
-            () -> new BMWeatheringCopperPanelBigHoleBlock(BMWeatheringCopper.WeatherState.OXIDIZED,
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, BMWeatheringCopper.WeatherState.OXIDIZED,
                     BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_COPPER_PANEL1 = registerBlock("waxed_copper_panel1",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_PANEL2 = registerBlock("waxed_copper_panel2",
-            () -> new BMWaxedPanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_COPPER_PANEL3 = registerBlock("waxed_copper_panel3",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_PANEL1 = registerBlock("waxed_exposed_copper_panel1",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_PANEL2 = registerBlock("waxed_exposed_copper_panel2",
-            () -> new BMWaxedPanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_EXPOSED_COPPER_PANEL3 = registerBlock("waxed_exposed_copper_panel3",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_PANEL1 = registerBlock("waxed_weathered_copper_panel1",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_PANEL2 = registerBlock("waxed_weathered_copper_panel2",
-            () -> new BMWaxedPanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_WEATHERED_COPPER_PANEL3 = registerBlock("waxed_weathered_copper_panel3",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_PANEL1 = registerBlock("waxed_oxidized_copper_panel1",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_PANEL2 = registerBlock("waxed_oxidized_copper_panel2",
-            () -> new BMWaxedPanelBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock(true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
     public static final RegistryObject<Block> WAXED_OXIDIZED_COPPER_PANEL3 = registerBlock("waxed_oxidized_copper_panel3",
-            () -> new BMWaxedPanelBigHoleBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
+            () -> new BMWeatheringCopperPanelBlock((byte) 1, true, BMWeatheringCopper.WeatherState.OXIDIZED,
+                    BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.COPPER)
                             .strength(3.0F, 6.0F)));
 
     //Blocks end here
@@ -1350,14 +1486,16 @@ public static final RegistryObject<Block> COPPER_BARS1 = registerBlock("copper_b
         registerBlockItem(name, toReturn);
         return toReturn;
     }
+
     private static <T extends Block>RegistryObject<Item> registerBlockItem(String name, RegistryObject<T> block) {
         return BMItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
     }
 
     private static final Map<String, RegistryObject<Block>> BLOCK_MAP = new HashMap<>();
     static {
-        BLOCKS.getEntries().forEach(entry ->
-                BLOCK_MAP.put(entry.getId().getPath(), entry)
+        BLOCKS.getEntries().forEach(entry -> {
+                    if (entry.getId() != null) BLOCK_MAP.put(entry.getId().getPath(), entry);
+                }
         );
     }
 

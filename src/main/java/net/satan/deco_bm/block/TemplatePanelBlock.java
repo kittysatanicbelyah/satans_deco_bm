@@ -33,38 +33,77 @@ public class TemplatePanelBlock extends Block implements SimpleWaterloggedBlock 
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final EnumProperty<Direction.Axis> AXIS = BlockStateProperties.HORIZONTAL_AXIS;
     public static final IntegerProperty ROTATION = IntegerProperty.create("rotation", 0, 3);
-    private final ImmutableMap<BlockState, VoxelShape> shapes = this.makeShapes();
-
     public static final BooleanProperty POWERED = BlockStateProperties.POWERED;
 
-    public TemplatePanelBlock (Properties properties) {
+    private final ImmutableMap<BlockState, VoxelShape> shapes;
+    private final ImmutableMap<BlockState, VoxelShape> collisionShapes;
+
+    public TemplatePanelBlock (byte type, Properties properties) {
         super(properties);
+        this.collisionShapes = this.makeShapes(type);
+        this.shapes = this.makeShapes((byte) 0);
         this.registerDefaultState(this.stateDefinition.any().setValue(AXIS, Direction.Axis.X).setValue(ROTATION,
                 0).setValue(WATERLOGGED, false).setValue(POWERED, false));
     }
-    public ImmutableMap<BlockState, VoxelShape> makeShapes() {
+
+    public TemplatePanelBlock (Properties properties) {
+        super(properties);
+        this.shapes = this.makeShapes((byte)0);
+        this.collisionShapes = this.makeShapes((byte) 0);
+        this.registerDefaultState(this.stateDefinition.any().setValue(AXIS, Direction.Axis.X).setValue(ROTATION,
+                0).setValue(WATERLOGGED, false).setValue(POWERED, false));
+    }
+
+    public ImmutableMap<BlockState, VoxelShape> makeShapes(byte type) {
         return this.getShapeForEachState(state -> {
-            if (state.getValue(ROTATION) == 0) {
+            if(type == 1) {
+                if (state.getValue(ROTATION) == 0) {
+                    return switch (state.getValue(AXIS)) {
+                        case Z -> Shapes.or(
+                                box(7, 11, 0, 9, 16, 16),
+                                box(7, 0, 11, 9, 11, 16));
+                        default -> Shapes.or(
+                                box(0, 11, 7, 16, 16, 9),
+                                box(0, 0, 7, 5, 11, 9));
+                    };
+                } else if (state.getValue(ROTATION) == 1) {
+                    return switch (state.getValue(AXIS)) {
+                        case Z -> Shapes.or(
+                                box(7, 11, 0, 9, 16, 16),
+                                box(7, 0, 0, 9, 11, 5));
+                        default -> Shapes.or(
+                                box(0, 11, 7, 16, 16, 9),
+                                box(11, 0, 7, 16, 11, 9));
+                    };
+                } else if (state.getValue(ROTATION) == 2) {
+                    return switch (state.getValue(AXIS)) {
+                        case Z -> Shapes.or(
+                                box(7, 0, 0, 9, 5, 16),
+                                box(7, 5, 0, 9, 16, 5));
+                        default -> Shapes.or(
+                                box(0, 0, 7, 16, 5, 9),
+                                box(11, 5, 7, 16, 16, 9));
+                    };
+                } else if (state.getValue(ROTATION) == 3) {
+                    return switch (state.getValue(AXIS)) {
+                        case Z -> Shapes.or(
+                                box(7, 0, 11, 9, 16, 16),
+                                box(7, 0, 0, 9, 5, 11));
+                        default -> Shapes.or(
+                                box(0, 0, 7, 5, 16, 9),
+                                box(5, 0, 7, 16, 5, 9));
+                    };
+                }
                 return switch (state.getValue(AXIS)) {
-                    case Z -> box(7, 0, 0, 9, 16, 16);
-                    default -> box(0, 0, 7, 16, 16, 9);
-                };
-            } else if (state.getValue(ROTATION) == 1) {
-                return switch (state.getValue(AXIS)) {
-                    case Z -> box(7, 0, 0, 9, 16, 16);
-                    default -> box(0, 0, 7, 16, 16, 9);
-                };
-            } else if (state.getValue(ROTATION) == 2) {
-                return switch (state.getValue(AXIS)) {
-                    case Z -> box(7, 0, 0, 9, 16, 16);
-                    default -> box(0, 0, 7, 16, 16, 9);
-                };
-            } else if (state.getValue(ROTATION) == 3) {
-                return switch (state.getValue(AXIS)) {
-                    case Z -> box(7, 0, 0, 9, 16, 16);
-                    default -> box(0, 0, 7, 16, 16, 9);
+                    case Z -> Shapes.or(
+                            box(0, 11, 7, 16, 16, 9),
+                            box(0, 0, 7, 11, 11, 9));
+                    default -> Shapes.or(
+                            box(7, 11, 0, 9, 16, 16),
+                            box(7, 0, 0, 9, 11, 11));
                 };
             }
+
             return switch (state.getValue(AXIS)) {
                 case Z -> box(7, 0, 0, 9, 16, 16);
                 default -> box(0, 0, 7, 16, 16, 9);
@@ -75,6 +114,11 @@ public class TemplatePanelBlock extends Block implements SimpleWaterloggedBlock 
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
         return shapes.get(state);
+    }
+
+    @Override
+    public VoxelShape getCollisionShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
+        return collisionShapes.get(state);
     }
 
     @Override
