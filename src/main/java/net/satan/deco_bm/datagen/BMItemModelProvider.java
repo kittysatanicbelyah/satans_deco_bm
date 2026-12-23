@@ -490,15 +490,17 @@ public class BMItemModelProvider extends ItemModelProvider {
     }
 
     private ItemModelBuilder simpleBlockItem(RegistryObject<Block> block) {
+        assert block.getId() != null;
         return withExistingParent(block.getId().getPath(),
-                new ResourceLocation("item/generated"))
-                .texture("layer0", new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()));
+                ResourceLocation.withDefaultNamespace("item/generated"))
+                        .texture("layer0", ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()));
     }
 
     private ItemModelBuilder simpleBlockItemWaxed(RegistryObject<Block> block) {
+        assert block.getId() != null;
         return withExistingParent(block.getId().getPath(),
-                new ResourceLocation("item/generated"))
-                .texture("layer0", new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()).toString()
+                ResourceLocation.withDefaultNamespace("item/generated"))
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()).toString()
                         .replace("waxed_",""));
     }
 
@@ -506,16 +508,17 @@ public class BMItemModelProvider extends ItemModelProvider {
         int num1 = (Integer.parseInt(block.getId().getPath().replaceAll("[^\\d]", "")) * 4) - 3;
         String panel1 = block.getId().getPath().replaceAll("[\\dl]", "") + num1;
         return withExistingParent(block.getId().getPath(),
-                new ResourceLocation("item/generated"))
-                .texture("layer0", new ResourceLocation(satans_deco_bm.MODID, "block/" + panel1
+                ResourceLocation.withDefaultNamespace("item/generated"))
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + panel1
                         .replace("l","")));
     }
     private ItemModelBuilder simpleBlockItemNoLWaxed(RegistryObject<Block> block) {
+        assert block.getId() != null;
         int num1 = (Integer.parseInt(block.getId().getPath().replaceAll("[^\\d]", "")) * 4) - 3;
         String panel1 = block.getId().getPath().replaceAll("[\\dl]", "") + num1;
         return withExistingParent(block.getId().getPath(),
-                new ResourceLocation("item/generated"))
-                .texture("layer0", new ResourceLocation(satans_deco_bm.MODID, "block/" + panel1
+                ResourceLocation.withDefaultNamespace("item/generated"))
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + panel1
                         .replace("l","").replace("waxed_", "")));
     }
 }

@@ -17,13 +17,68 @@ import net.satan.deco_bm.block.*;
 import net.satan.deco_bm.block.util.BMWeatheringCopper;
 import net.satan.deco_bm.satans_deco_bm;
 
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
 
 public class BMBlocks {
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, satans_deco_bm.MODID);
-//Blocks go here
+
+    private record barsVariant(String suffix, Integer archIndex) {}
+
+    // no 25, 29, 31, 32 (removed due to being crap)
+    private static final List<barsVariant> BARS_VARIANTS = List.of(
+            new barsVariant("",   null),
+            new barsVariant("1",  null),
+            new barsVariant("2",  null),
+            new barsVariant("3",  0),
+            new barsVariant("4",  1),
+            new barsVariant("5",  null),
+            new barsVariant("6",  null),
+            new barsVariant("7",  2),
+            new barsVariant("8",  3),
+            new barsVariant("9",  null),
+            new barsVariant("10", null),
+            new barsVariant("11", null),
+            new barsVariant("12", null),
+            new barsVariant("13", null),
+            new barsVariant("14", null),
+            new barsVariant("15", null),
+            new barsVariant("16", null),
+            new barsVariant("17", null),
+            new barsVariant("18", null),
+            new barsVariant("19", null),
+            new barsVariant("20", null),
+            new barsVariant("21", 4),
+            new barsVariant("22", null),
+            new barsVariant("23", null),
+            new barsVariant("24", null),
+            new barsVariant("26", null),
+            new barsVariant("27", null),
+            new barsVariant("28", null),
+            new barsVariant("30", null),
+            new barsVariant("33", null),
+            new barsVariant("34", null)
+    );
+
+    public static final List<RegistryObject<Block>> IRON_BARS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> GOLD_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> EMERALD_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> DARKMETAL_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> CLOUD_BARSS = new ArrayList<>();
+
+    public static final List<RegistryObject<Block>> COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> EXPOSED_COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> WEATHERED_COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> OXIDIZED_COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> WAXED_COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> WAXED_EXPOSED_COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> WAXED_WEATHERED_COPPER_BARSS = new ArrayList<>();
+    public static final List<RegistryObject<Block>> WAXED_OXIDIZED_COPPER_BARSS = new ArrayList<>();
+
+    //Blocks go here
     //bars
     public static final RegistryObject<Block> IRON_BARS1 = registerBlock("iron_bars1",
             () -> new IronBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));

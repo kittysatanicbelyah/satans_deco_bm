@@ -54,6 +54,23 @@ public class TemplatePanelBlock extends Block implements SimpleWaterloggedBlock 
                 0).setValue(WATERLOGGED, false).setValue(POWERED, false));
     }
 
+    @Override
+    public VoxelShape getBlockSupportShape(BlockState state, BlockGetter level, BlockPos pos) {
+        VoxelShape base = super.getBlockSupportShape(state, level, pos);
+        return switch (state.getValue(AXIS)) {
+            case Z -> Shapes.or(base,
+                    Shapes.or(
+                            box(0, 0, 15, 16, 16, 16),
+                            box(0, 0, 0, 16, 16, 1))
+                    );
+            default -> Shapes.or(base,
+                    Shapes.or(
+                            box(15, 0, 0, 16, 16, 16),
+                            box(0, 0, 0, 1, 16, 16))
+            );
+        };
+    }
+
     public ImmutableMap<BlockState, VoxelShape> makeShapes(byte type) {
         return this.getShapeForEachState(state -> {
             if(type == 1) {

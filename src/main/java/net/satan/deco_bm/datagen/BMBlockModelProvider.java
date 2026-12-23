@@ -499,13 +499,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     //registry objects
 
     private BlockModelBuilder barsModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSide(name, bars, bars, edge),
@@ -518,13 +519,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsNoCapModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSide(name, bars, bars, edge),
@@ -535,13 +537,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsNonstraightNoCapModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideNonstraight(name, bars, bars, bars),
@@ -552,13 +555,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsNonstraightModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideNonstraight(name, bars, bars, bars),
@@ -571,13 +575,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsVModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideV(name, bars, bars, bars),
@@ -590,13 +595,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsUNoCapModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideU(name, bars, bars, edge),
@@ -607,13 +613,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsReverseVModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideReverseV(name, bars, bars, bars),
@@ -626,13 +633,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsReverseUNoCapModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideReverseU(name, bars, bars, edge),
@@ -643,13 +651,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsUModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideU(name, bars, bars, edge),
@@ -662,13 +671,14 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder barsReverseUModels(RegistryObject<Block> block) {
+        assert block.getId() != null;
         String name = block.getId().toString();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
 
-        ResourceLocation bars = new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath());
-        ResourceLocation edge = new ResourceLocation(mId, blockId);
+        ResourceLocation bars = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath());
+        ResourceLocation edge = ResourceLocation.fromNamespaceAndPath(mId, blockId);
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(barsPost(name, bars, edge),
                 barsPostEnds(name, bars, edge),
                 barsSideReverseU(name, bars, bars, edge),
@@ -681,12 +691,13 @@ public class BMBlockModelProvider extends BlockModelProvider {
     }
 
     private BlockModelBuilder panelModels(RegistryObject<Block> block) {
-       String name = block.getId().getPath();
+        assert block.getId() != null;
+        String name = block.getId().getPath();
         if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
-        ResourceLocation texture1 = new ResourceLocation(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,0));
-        ResourceLocation texture2 = new ResourceLocation(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,1));
-        ResourceLocation texture3 = new ResourceLocation(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,2));
-        ResourceLocation texture4 = new ResourceLocation(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,3));
+        ResourceLocation texture1 = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,0));
+        ResourceLocation texture2 = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,1));
+        ResourceLocation texture3 = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,2));
+        ResourceLocation texture4 = ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + BMSupGen.getPanelTexture(block,3));
 
         for (BlockModelBuilder blockModelBuilder : Arrays.asList(panelRot0(name, texture1, texture1),
                 panelRot1(name, texture2, texture2),
@@ -700,40 +711,40 @@ public class BMBlockModelProvider extends BlockModelProvider {
     //models
 
     public BlockModelBuilder barsPost(String name, ResourceLocation particle, ResourceLocation bars) {
-        return withExistingParent(name + "_post", new ResourceLocation("block/iron_bars_post"))
+        return withExistingParent(name + "_post", ResourceLocation.withDefaultNamespace("block/iron_bars_post"))
                 .texture("particle", particle)
                 .texture("bars", bars).renderType("cutout_mipped");
     }
 
     public BlockModelBuilder barsPostEnds(String name, ResourceLocation particle, ResourceLocation edge) {
-        return withExistingParent(name + "_post_ends", new ResourceLocation("block/iron_bars_post_ends"))
+        return withExistingParent(name + "_post_ends", ResourceLocation.withDefaultNamespace("block/iron_bars_post_ends"))
                 .texture("particle", particle)
                 .texture("edge", edge).renderType("cutout_mipped");
     }
 
     public BlockModelBuilder barsSide(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
-        return withExistingParent(name + "_side", new ResourceLocation("block/iron_bars_side"))
+        return withExistingParent(name + "_side", ResourceLocation.withDefaultNamespace("block/iron_bars_side"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
     }
 
     public BlockModelBuilder barsSideAlt(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
-        return withExistingParent(name + "_side_alt", new ResourceLocation("block/iron_bars_side_alt"))
+        return withExistingParent(name + "_side_alt", ResourceLocation.withDefaultNamespace("block/iron_bars_side_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
     }
 
     public BlockModelBuilder barsCap(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
-        return withExistingParent(name + "_cap", new ResourceLocation("block/iron_bars_cap"))
+        return withExistingParent(name + "_cap", ResourceLocation.withDefaultNamespace("block/iron_bars_cap"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
     }
 
     public BlockModelBuilder barsCapAlt(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
-        return withExistingParent(name + "_cap_alt", new ResourceLocation("block/iron_bars_cap_alt"))
+        return withExistingParent(name + "_cap_alt", ResourceLocation.withDefaultNamespace("block/iron_bars_cap_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -741,7 +752,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideNonstraight(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/nonstraight_bars_side"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/nonstraight_bars_side"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -749,7 +760,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideAltNonstraight(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side_alt",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/nonstraight_bars_side_alt"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/nonstraight_bars_side_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -757,7 +768,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideV(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/v_bars_side"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/v_bars_side"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -765,7 +776,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideAltV(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side_alt",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/v_bars_side_alt"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/v_bars_side_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -773,7 +784,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideReverseV(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/reverse_v_bars_side"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/reverse_v_bars_side"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -781,7 +792,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideAltReverseV(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side_alt",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/reverse_v_bars_side_alt"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/reverse_v_bars_side_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -789,7 +800,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideU(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/u_bars_side"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/u_bars_side"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -797,7 +808,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideAltU(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side_alt",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/u_bars_side_alt"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/u_bars_side_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -805,7 +816,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideReverseU(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/reverse_u_bars_side"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/reverse_u_bars_side"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -813,7 +824,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder barsSideAltReverseU(String name, ResourceLocation particle, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_side_alt",
-                new ResourceLocation(satans_deco_bm.MODID,"block/bars/reverse_u_bars_side_alt"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/bars/reverse_u_bars_side_alt"))
                 .texture("particle", particle)
                 .texture("bars", bars)
                 .texture("edge", edge).renderType("cutout_mipped");
@@ -821,7 +832,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder panelRot0(String name, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_rotation_0",
-                new ResourceLocation(satans_deco_bm.MODID,"block/panel/template_panel"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/panel/template_panel"))
                 .texture("bars", bars)
                 .texture("edge", edge)
                 .texture("particle", bars).renderType("cutout_mipped");
@@ -829,7 +840,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder panelRot1(String name, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_rotation_1",
-                new ResourceLocation(satans_deco_bm.MODID,"block/panel/template_panel"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/panel/template_panel"))
                 .texture("bars", bars)
                 .texture("edge", edge)
                 .texture("particle", bars).renderType("cutout_mipped");
@@ -837,7 +848,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder panelRot2(String name, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_rotation_2",
-                new ResourceLocation(satans_deco_bm.MODID,"block/panel/template_panel"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/panel/template_panel"))
                 .texture("bars", bars)
                 .texture("edge", edge)
                 .texture("particle", bars).renderType("cutout_mipped");
@@ -845,7 +856,7 @@ public class BMBlockModelProvider extends BlockModelProvider {
 
     public BlockModelBuilder panelRot3(String name, ResourceLocation bars, ResourceLocation edge) {
         return withExistingParent(name + "_rotation_3",
-                new ResourceLocation(satans_deco_bm.MODID,"block/panel/template_panel"))
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID,"block/panel/template_panel"))
                 .texture("bars", bars)
                 .texture("edge", edge)
                 .texture("particle", bars).renderType("cutout_mipped");

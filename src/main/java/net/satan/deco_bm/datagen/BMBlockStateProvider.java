@@ -28,6 +28,7 @@ public class BMBlockStateProvider extends BlockStateProvider {
             @Override protected void registerModels() {}
         };
     }
+
     private final BMBlockModelProvider bmBlockModels;
 //inputs
 @Override
@@ -505,14 +506,18 @@ public class BMBlockStateProvider extends BlockStateProvider {
     //inputs manipulation
 //default bars. Don't think much about textures. They're set in DecoBlockModProvider currently
     private void barsBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         RegistryObject<Block> wax = block;
-        if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
+        if (block.getId().getPath().contains("waxed_")){
+            block = BMSupGen.getDecoNonWaxed(block);
+            assert block.getId() != null;
+        }
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
-    barsBlockInternal(wax.get(), wax.getId().toString(),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
-                new ResourceLocation(mId, blockId));
+        barsBlockInternal(wax.get(), wax.getId().toString(),
+            ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
+            ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
+            ResourceLocation.fromNamespaceAndPath(mId, blockId));
 
     }
     private void barsBlockInternal(Block block, String baseName,
@@ -528,14 +533,18 @@ public class BMBlockStateProvider extends BlockStateProvider {
     }
 
     private void barsNoCapBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         RegistryObject<Block> wax = block;
-        if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
+        if (block.getId().getPath().contains("waxed_")){
+            block = BMSupGen.getDecoNonWaxed(block);
+            assert block.getId() != null;
+        }
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
         barsNoCapBlockInternal(wax.get(), wax.getId().toString(),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
-                new ResourceLocation(mId, blockId));
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
+                ResourceLocation.fromNamespaceAndPath(mId, blockId));
 
     }
     private void barsNoCapBlockInternal(Block block, String baseName,
@@ -550,14 +559,18 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with different side and side_alt UV
     private void barsNonstraightBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         RegistryObject<Block> wax = block;
-        if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
+        if (block.getId().getPath().contains("waxed_")){
+            block = BMSupGen.getDecoNonWaxed(block);
+            assert block.getId() != null;
+        }
         String blockId = BMSupGen.BlockIdFilter(block);
         String mId = BMSupGen.ModIdFilter(block);
         barsBlockNonstraightInternal(wax.get(), wax.getId().toString(),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
-                new ResourceLocation(mId, blockId));
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath()),
+                ResourceLocation.fromNamespaceAndPath(mId, blockId));
 
     }
     private void barsBlockNonstraightInternal(Block block, String baseName,
@@ -572,10 +585,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with different side and side_alt UV and false ends
     private void barsNonstraightFalseEndsBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockNonstraightFalseEndsInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
 
     }
     private void barsBlockNonstraightFalseEndsInternal(Block block, String baseName,
@@ -590,10 +604,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with no lower cap of side and side_alt
     private void barsVBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockVInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
 
     }
     private void barsBlockVInternal(Block block, String baseName,
@@ -610,10 +625,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with no lower parts of side and side_alt + false post_ends
     private void barsUBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockUInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
 
     }
     private void barsBlockUInternal(Block block, String baseName,
@@ -629,10 +645,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
     }
     //bars with no cap and cap_alt + no lower parts of side and side_alt + false post_ends
     private void barsUNoCapBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockUNoCapInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
     }
     private void barsBlockUNoCapInternal(Block block, String baseName,
                                     ResourceLocation particle, ResourceLocation bars,
@@ -646,10 +663,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with no lower cap of side and side_alt and upside down
     private void barsReverseVBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockReverseVInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
 
     }
     private void barsBlockReverseVInternal(Block block, String baseName,
@@ -666,10 +684,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with no lower parts of side and side_alt
     private void barsReverseUBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockReverseUInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
 
     }
     private void barsBlockReverseUInternal(Block block, String baseName,
@@ -686,10 +705,11 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //bars with no cap and cap_alt + no lower parts of side and side_alt
     private void barsReverseUNoCapBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         barsBlockReverseUNoCapInternal(block.get(), block.getId().toString(),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"),
-                new ResourceLocation("block/iron_bars"));
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"),
+                ResourceLocation.withDefaultNamespace("block/iron_bars"));
 
     }
     private void barsBlockReverseUNoCapInternal(Block block, String baseName,
@@ -794,11 +814,15 @@ public class BMBlockStateProvider extends BlockStateProvider {
 
     //default panels. Dont think much about textures just make sure they actually exist. In actuality they're set in DecoBlockModelProvider
     private void panelBlockState(RegistryObject<Block> block) {
+        assert block.getId() != null;
         RegistryObject<Block> wax = block;
-        if (block.getId().getPath().contains("waxed_")) block = BMSupGen.getDecoNonWaxed(block);
+        if (block.getId().getPath().contains("waxed_")){
+            block = BMSupGen.getDecoNonWaxed(block);
+            assert block.getId() != null;
+        }
         panelBlockInternal(wax.get(), wax.getId().toString(),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath().replace("l", "")),
-                new ResourceLocation(satans_deco_bm.MODID, "block/" + block.getId().getPath().replace("l", "")));
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath().replace("l", "")),
+                ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, "block/" + block.getId().getPath().replace("l", "")));
     }
     private void panelBlockInternal(Block block, String baseName,
                                     ResourceLocation bars, ResourceLocation edge) {
@@ -813,7 +837,6 @@ public class BMBlockStateProvider extends BlockStateProvider {
                             int YRot = 0;
                                 if (state.getValue(TemplatePanelBlock.AXIS) == Direction.Axis.Z) YRot = 270;
                             ModelFile model = rot0;
-                              if (state.getValue(TemplatePanelBlock.ROTATION) == 0) {model = rot0;}
                               if (state.getValue(TemplatePanelBlock.ROTATION) == 1) {model = rot1;}
                               if (state.getValue(TemplatePanelBlock.ROTATION) == 2) {model = rot2;}
                               if (state.getValue(TemplatePanelBlock.ROTATION) == 3) {model = rot3;}

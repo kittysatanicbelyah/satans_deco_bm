@@ -606,7 +606,23 @@ public class BMRecipeProvider extends RecipeProvider implements IConditionBuilde
         waxedMaking(recipe, RecipeCategory.DECORATIONS, BMBlocks.WAXED_OXIDIZED_COPPER_PANEL2.get(), BMBlocks.OXIDIZED_COPPER_PANEL2.get(), BMBlocks.WAXED_COPPER_PANEL1.get());
         waxedMaking(recipe, RecipeCategory.DECORATIONS, BMBlocks.WAXED_OXIDIZED_COPPER_PANEL3.get(), BMBlocks.OXIDIZED_COPPER_PANEL3.get(), BMBlocks.WAXED_COPPER_PANEL1.get());
 
+        //stonecutter
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, Blocks.IRON_BARS, BMTags.CItems.IRON_BARS, 1, Blocks.IRON_BARS);
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.GOLD_BARS.get(), BMTags.CItems.GOLD_BARS, 1, BMBlocks.GOLD_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.DARKMETAL_BARS.get(), BMTags.DecoItems.DARKMETAL_BARS, 1, BMBlocks.DARKMETAL_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.EMERALD_BARS.get(), BMTags.CItems.EMERALD_BARS, 1, BMBlocks.EMERALD_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.CLOUD_BARS.get(), BMTags.DecoItems.CLOUD_BARS, 1, BMBlocks.CLOUD_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.COPPER_BARS.get(), BMTags.CItems.COPPER_BARS, 1, BMBlocks.COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.EXPOSED_COPPER_BARS.get(), BMTags.CItems.EXPOSED_COPPER_BARS, 1, BMBlocks.EXPOSED_COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.WEATHERED_COPPER_BARS.get(), BMTags.CItems.WEATHERED_COPPER_BARS, 1, BMBlocks.WEATHERED_COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.OXIDIZED_COPPER_BARS.get(), BMTags.CItems.OXIDIZED_COPPER_BARS, 1, BMBlocks.OXIDIZED_COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.WAXED_COPPER_BARS.get(), BMTags.CItems.WAXED_COPPER_BARS, 1, BMBlocks.WAXED_COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.WAXED_EXPOSED_COPPER_BARS.get(), BMTags.CItems.WAXED_EXPOSED_COPPER_BARS, 1, BMBlocks.WAXED_EXPOSED_COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.WAXED_WEATHERED_COPPER_BARS.get(), BMTags.CItems.WAXED_WEATHERED_COPPER_BARS, 1, BMBlocks.WAXED_WEATHERED_COPPER_BARS.get());
+        stonecutterTag(recipe, RecipeCategory.DECORATIONS, BMBlocks.WAXED_OXIDIZED_COPPER_BARS.get(), BMTags.CItems.WAXED_OXIDIZED_COPPER_BARS, 1, BMBlocks.WAXED_OXIDIZED_COPPER_BARS.get());
+
     }
+
     protected static void barsMaking (Consumer<FinishedRecipe> recipe, RecipeCategory category, ItemLike result,
                                      ItemLike ingredient, int amount, ItemLike unlock, TagKey<Item> ingredient1) {
         ShapelessRecipeBuilder.shapeless(category, result, amount).requires(ingredient)
