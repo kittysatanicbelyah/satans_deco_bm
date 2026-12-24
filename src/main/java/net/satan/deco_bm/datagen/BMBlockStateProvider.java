@@ -17,6 +17,7 @@ import net.satan.deco_bm.datagen.util.BMSupGen;
 import net.satan.deco_bm.register.BMBlocks;
 import net.satan.deco_bm.satans_deco_bm;
 
+import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 public class BMBlockStateProvider extends BlockStateProvider {
@@ -34,473 +35,25 @@ public class BMBlockStateProvider extends BlockStateProvider {
 @Override
     protected void registerStatesAndModels() {
         //bars
-    barsNonstraightBlockState(BMBlocks.IRON_BARS1);
-    barsBlockState(BMBlocks.IRON_BARS2);
-    barsUNoCapBlockState(BMBlocks.IRON_BARS3);
-    barsVBlockState(BMBlocks.IRON_BARS4);
-    barsUBlockState(BMBlocks.IRON_BARS5);
-    barsVBlockState(BMBlocks.IRON_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.IRON_BARS7);
-    barsReverseVBlockState(BMBlocks.IRON_BARS8);
-    barsReverseUBlockState(BMBlocks.IRON_BARS9);
-    barsReverseVBlockState(BMBlocks.IRON_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.IRON_BARS11);
-    barsUBlockState(BMBlocks.IRON_BARS13);
-    barsReverseUBlockState(BMBlocks.IRON_BARS12);
-    barsBlockState(BMBlocks.IRON_BARS14);
-    barsBlockState(BMBlocks.IRON_BARS15);
-    barsBlockState(BMBlocks.IRON_BARS16);
-    barsBlockState(BMBlocks.IRON_BARS17);
-    barsBlockState(BMBlocks.IRON_BARS18);
-    barsBlockState(BMBlocks.IRON_BARS19);
-    barsNonstraightBlockState(BMBlocks.IRON_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.IRON_BARS21);
-    barsBlockState(BMBlocks.IRON_BARS22);
-    barsBlockState(BMBlocks.IRON_BARS23);
-    barsBlockState(BMBlocks.IRON_BARS24);
-    barsBlockState(BMBlocks.IRON_BARS26);
-    barsBlockState(BMBlocks.IRON_BARS27);
-    barsBlockState(BMBlocks.IRON_BARS28);
-    barsBlockState(BMBlocks.IRON_BARS30);
-    barsBlockState(BMBlocks.IRON_BARS33);
-    barsNoCapBlockState(BMBlocks.IRON_BARS34);
-
-    barsBlockState(BMBlocks.GOLD_BARS);
-    barsNonstraightBlockState(BMBlocks.GOLD_BARS1);
-    barsBlockState(BMBlocks.GOLD_BARS2);
-    barsUNoCapBlockState(BMBlocks.GOLD_BARS3);
-    barsVBlockState(BMBlocks.GOLD_BARS4);
-    barsUBlockState(BMBlocks.GOLD_BARS5);
-    barsVBlockState(BMBlocks.GOLD_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.GOLD_BARS7);
-    barsReverseVBlockState(BMBlocks.GOLD_BARS8);
-    barsReverseUBlockState(BMBlocks.GOLD_BARS9);
-    barsReverseVBlockState(BMBlocks.GOLD_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.GOLD_BARS11);
-    barsUBlockState(BMBlocks.GOLD_BARS13);
-    barsReverseUBlockState(BMBlocks.GOLD_BARS12);
-    barsBlockState(BMBlocks.GOLD_BARS14);
-    barsBlockState(BMBlocks.GOLD_BARS15);
-    barsBlockState(BMBlocks.GOLD_BARS16);
-    barsBlockState(BMBlocks.GOLD_BARS17);
-    barsBlockState(BMBlocks.GOLD_BARS18);
-    barsBlockState(BMBlocks.GOLD_BARS19);
-    barsNonstraightBlockState(BMBlocks.GOLD_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.GOLD_BARS21);
-    barsBlockState(BMBlocks.GOLD_BARS22);
-    barsBlockState(BMBlocks.GOLD_BARS23);
-    barsBlockState(BMBlocks.GOLD_BARS24);
-    barsBlockState(BMBlocks.GOLD_BARS26);
-    barsBlockState(BMBlocks.GOLD_BARS27);
-    barsBlockState(BMBlocks.GOLD_BARS28);
-    barsBlockState(BMBlocks.GOLD_BARS30);
-    barsBlockState(BMBlocks.GOLD_BARS33);
-    barsNoCapBlockState(BMBlocks.GOLD_BARS34);
-
-    barsBlockState(BMBlocks.EMERALD_BARS);
-    barsNonstraightBlockState(BMBlocks.EMERALD_BARS1);
-    barsBlockState(BMBlocks.EMERALD_BARS2);
-    barsUNoCapBlockState(BMBlocks.EMERALD_BARS3);
-    barsVBlockState(BMBlocks.EMERALD_BARS4);
-    barsUBlockState(BMBlocks.EMERALD_BARS5);
-    barsVBlockState(BMBlocks.EMERALD_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.EMERALD_BARS7);
-    barsReverseVBlockState(BMBlocks.EMERALD_BARS8);
-    barsReverseUBlockState(BMBlocks.EMERALD_BARS9);
-    barsReverseVBlockState(BMBlocks.EMERALD_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.EMERALD_BARS11);
-    barsUBlockState(BMBlocks.EMERALD_BARS13);
-    barsReverseUBlockState(BMBlocks.EMERALD_BARS12);
-    barsBlockState(BMBlocks.EMERALD_BARS14);
-    barsBlockState(BMBlocks.EMERALD_BARS15);
-    barsBlockState(BMBlocks.EMERALD_BARS16);
-    barsBlockState(BMBlocks.EMERALD_BARS17);
-    barsBlockState(BMBlocks.EMERALD_BARS18);
-    barsBlockState(BMBlocks.EMERALD_BARS19);
-    barsNonstraightBlockState(BMBlocks.EMERALD_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.EMERALD_BARS21);
-    barsBlockState(BMBlocks.EMERALD_BARS22);
-    barsBlockState(BMBlocks.EMERALD_BARS23);
-    barsBlockState(BMBlocks.EMERALD_BARS24);
-    barsBlockState(BMBlocks.EMERALD_BARS26);
-    barsBlockState(BMBlocks.EMERALD_BARS27);
-    barsBlockState(BMBlocks.EMERALD_BARS28);
-    barsBlockState(BMBlocks.EMERALD_BARS30);
-    barsBlockState(BMBlocks.EMERALD_BARS33);
-    barsNoCapBlockState(BMBlocks.EMERALD_BARS34);
-
-    barsBlockState(BMBlocks.DARKMETAL_BARS);
-    barsNonstraightBlockState(BMBlocks.DARKMETAL_BARS1);
-    barsBlockState(BMBlocks.DARKMETAL_BARS2);
-    barsUNoCapBlockState(BMBlocks.DARKMETAL_BARS3);
-    barsVBlockState(BMBlocks.DARKMETAL_BARS4);
-    barsUBlockState(BMBlocks.DARKMETAL_BARS5);
-    barsVBlockState(BMBlocks.DARKMETAL_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.DARKMETAL_BARS7);
-    barsReverseVBlockState(BMBlocks.DARKMETAL_BARS8);
-    barsReverseUBlockState(BMBlocks.DARKMETAL_BARS9);
-    barsReverseVBlockState(BMBlocks.DARKMETAL_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.DARKMETAL_BARS11);
-    barsUBlockState(BMBlocks.DARKMETAL_BARS13);
-    barsReverseUBlockState(BMBlocks.DARKMETAL_BARS12);
-    barsBlockState(BMBlocks.DARKMETAL_BARS14);
-    barsBlockState(BMBlocks.DARKMETAL_BARS15);
-    barsBlockState(BMBlocks.DARKMETAL_BARS16);
-    barsBlockState(BMBlocks.DARKMETAL_BARS17);
-    barsBlockState(BMBlocks.DARKMETAL_BARS18);
-    barsBlockState(BMBlocks.DARKMETAL_BARS19);
-    barsNonstraightBlockState(BMBlocks.DARKMETAL_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.DARKMETAL_BARS21);
-    barsBlockState(BMBlocks.DARKMETAL_BARS22);
-    barsBlockState(BMBlocks.DARKMETAL_BARS23);
-    barsBlockState(BMBlocks.DARKMETAL_BARS24);
-    barsBlockState(BMBlocks.DARKMETAL_BARS26);
-    barsBlockState(BMBlocks.DARKMETAL_BARS27);
-    barsBlockState(BMBlocks.DARKMETAL_BARS28);
-    barsBlockState(BMBlocks.DARKMETAL_BARS30);
-    barsBlockState(BMBlocks.DARKMETAL_BARS33);
-    barsNoCapBlockState(BMBlocks.DARKMETAL_BARS34);
-
-    barsBlockState(BMBlocks.CLOUD_BARS);
-    barsNonstraightBlockState(BMBlocks.CLOUD_BARS1);
-    barsBlockState(BMBlocks.CLOUD_BARS2);
-    barsUNoCapBlockState(BMBlocks.CLOUD_BARS3);
-    barsVBlockState(BMBlocks.CLOUD_BARS4);
-    barsUBlockState(BMBlocks.CLOUD_BARS5);
-    barsVBlockState(BMBlocks.CLOUD_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.CLOUD_BARS7);
-    barsReverseVBlockState(BMBlocks.CLOUD_BARS8);
-    barsReverseUBlockState(BMBlocks.CLOUD_BARS9);
-    barsReverseVBlockState(BMBlocks.CLOUD_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.CLOUD_BARS11);
-    barsUBlockState(BMBlocks.CLOUD_BARS13);
-    barsReverseUBlockState(BMBlocks.CLOUD_BARS12);
-    barsBlockState(BMBlocks.CLOUD_BARS14);
-    barsBlockState(BMBlocks.CLOUD_BARS15);
-    barsBlockState(BMBlocks.CLOUD_BARS16);
-    barsBlockState(BMBlocks.CLOUD_BARS17);
-    barsBlockState(BMBlocks.CLOUD_BARS18);
-    barsBlockState(BMBlocks.CLOUD_BARS19);
-    barsNonstraightBlockState(BMBlocks.CLOUD_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.CLOUD_BARS21);
-    barsBlockState(BMBlocks.CLOUD_BARS22);
-    barsBlockState(BMBlocks.CLOUD_BARS23);
-    barsBlockState(BMBlocks.CLOUD_BARS24);
-    barsBlockState(BMBlocks.CLOUD_BARS26);
-    barsBlockState(BMBlocks.CLOUD_BARS27);
-    barsBlockState(BMBlocks.CLOUD_BARS28);
-    barsBlockState(BMBlocks.CLOUD_BARS30);
-    barsBlockState(BMBlocks.CLOUD_BARS33);
-    barsNoCapBlockState(BMBlocks.CLOUD_BARS34);
-
-    barsBlockState(BMBlocks.COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.COPPER_BARS1);
-    barsBlockState(BMBlocks.COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.COPPER_BARS3);
-    barsVBlockState(BMBlocks.COPPER_BARS4);
-    barsUBlockState(BMBlocks.COPPER_BARS5);
-    barsVBlockState(BMBlocks.COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.COPPER_BARS11);
-    barsUBlockState(BMBlocks.COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.COPPER_BARS12);
-    barsBlockState(BMBlocks.COPPER_BARS14);
-    barsBlockState(BMBlocks.COPPER_BARS15);
-    barsBlockState(BMBlocks.COPPER_BARS16);
-    barsBlockState(BMBlocks.COPPER_BARS17);
-    barsBlockState(BMBlocks.COPPER_BARS18);
-    barsBlockState(BMBlocks.COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.COPPER_BARS21);
-    barsBlockState(BMBlocks.COPPER_BARS22);
-    barsBlockState(BMBlocks.COPPER_BARS23);
-    barsBlockState(BMBlocks.COPPER_BARS24);
-    barsBlockState(BMBlocks.COPPER_BARS26);
-    barsBlockState(BMBlocks.COPPER_BARS27);
-    barsBlockState(BMBlocks.COPPER_BARS28);
-    barsBlockState(BMBlocks.COPPER_BARS30);
-    barsBlockState(BMBlocks.COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.COPPER_BARS34);
-
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.EXPOSED_COPPER_BARS1);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.EXPOSED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.EXPOSED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.EXPOSED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.EXPOSED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.EXPOSED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.EXPOSED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.EXPOSED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.EXPOSED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.EXPOSED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.EXPOSED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.EXPOSED_COPPER_BARS12);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS14);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS15);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS16);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS17);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS18);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.EXPOSED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.EXPOSED_COPPER_BARS21);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS22);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS23);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS24);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS26);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS27);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS28);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS30);
-    barsBlockState(BMBlocks.EXPOSED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.EXPOSED_COPPER_BARS34);
-
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.WEATHERED_COPPER_BARS1);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.WEATHERED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.WEATHERED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.WEATHERED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.WEATHERED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.WEATHERED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.WEATHERED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.WEATHERED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.WEATHERED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WEATHERED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.WEATHERED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.WEATHERED_COPPER_BARS12);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS14);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS15);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS16);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS17);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS18);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.WEATHERED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WEATHERED_COPPER_BARS21);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS22);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS23);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS24);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS26);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS27);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS28);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS30);
-    barsBlockState(BMBlocks.WEATHERED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.WEATHERED_COPPER_BARS34);
-
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.OXIDIZED_COPPER_BARS1);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.OXIDIZED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.OXIDIZED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.OXIDIZED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.OXIDIZED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.OXIDIZED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.OXIDIZED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.OXIDIZED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.OXIDIZED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.OXIDIZED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.OXIDIZED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.OXIDIZED_COPPER_BARS12);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS14);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS15);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS16);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS17);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS18);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.OXIDIZED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.OXIDIZED_COPPER_BARS21);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS22);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS23);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS24);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS26);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS27);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS28);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS30);
-    barsBlockState(BMBlocks.OXIDIZED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.OXIDIZED_COPPER_BARS34);
-
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.WAXED_COPPER_BARS1);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.WAXED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.WAXED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.WAXED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.WAXED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.WAXED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.WAXED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.WAXED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.WAXED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.WAXED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.WAXED_COPPER_BARS12);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS14);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS15);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS16);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS17);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS18);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.WAXED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_COPPER_BARS21);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS22);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS23);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS24);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS26);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS27);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS28);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS30);
-    barsBlockState(BMBlocks.WAXED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.WAXED_COPPER_BARS34);
-
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS1);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS12);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS14);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS15);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS16);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS17);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS18);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS21);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS22);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS23);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS24);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS26);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS27);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS28);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS30);
-    barsBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.WAXED_EXPOSED_COPPER_BARS34);
-
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS1);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS12);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS14);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS15);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS16);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS17);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS18);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS21);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS22);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS23);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS24);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS26);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS27);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS28);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS30);
-    barsBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.WAXED_WEATHERED_COPPER_BARS34);
-
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS);
-    barsNonstraightBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS1);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS2);
-    barsUNoCapBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS3);
-    barsVBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS4);
-    barsUBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS5);
-    barsVBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS6);
-    barsReverseUNoCapBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS7);
-    barsReverseVBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS8);
-    barsReverseUBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS9);
-    barsReverseVBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS10);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS11);
-    barsUBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS13);
-    barsReverseUBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS12);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS14);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS15);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS16);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS17);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS18);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS19);
-    barsNonstraightBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS20);
-    barsNonstraightFalseEndsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS21);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS22);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS23);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS24);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS26);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS27);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS28);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS30);
-    barsBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS33);
-    barsNoCapBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_BARS34);
+    //ALMOST identical to the one in model provider
+    for(List<RegistryObject<Block>> list : BMBlocks.BARS) for (int i=0; i<list.size(); i++) {
+        if (!list.get(i).getId().getPath().equals("iron_bars")) {
+            if (i == 1 || i == 20) {barsNonstraightBlockState(list.get(i));
+            } else if (i == 3) {barsUNoCapBlockState(list.get(i));
+            } else if (i == 4 || i == 6) {barsVBlockState(list.get(i));
+            } else if (i == 5 || i == 13) {barsUBlockState(list.get(i));
+            } else if (i == 7) {barsReverseUNoCapBlockState(list.get(i));
+            } else if (i == 8 || i == 10) {barsReverseVBlockState(list.get(i));
+            } else if (i == 9 || i == 12) {barsReverseUBlockState(list.get(i));
+            } else if (i == 30) {barsNoCapBlockState(list.get(i));
+            } else if (i == 21 || i==11) { barsNonstraightFalseEndsBlockState(list.get(i));
+            } else {barsBlockState(list.get(i));
+            }
+        }
+    }
 
     //panels
-    panelBlockState(BMBlocks.IRON_PANEL1);
-    panelBlockState(BMBlocks.IRON_PANEL2);
-    panelBlockState(BMBlocks.IRON_PANEL3);
-
-    panelBlockState(BMBlocks.GOLD_PANEL1);
-    panelBlockState(BMBlocks.GOLD_PANEL2);
-    panelBlockState(BMBlocks.GOLD_PANEL3);
-
-    panelBlockState(BMBlocks.EMERALD_PANEL1);
-    panelBlockState(BMBlocks.EMERALD_PANEL2);
-    panelBlockState(BMBlocks.EMERALD_PANEL3);
-
-    panelBlockState(BMBlocks.DARKMETAL_PANEL1);
-    panelBlockState(BMBlocks.DARKMETAL_PANEL2);
-    panelBlockState(BMBlocks.DARKMETAL_PANEL3);
-
-    panelBlockState(BMBlocks.CLOUD_PANEL1);
-    panelBlockState(BMBlocks.CLOUD_PANEL2);
-    panelBlockState(BMBlocks.CLOUD_PANEL3);
-
-    panelBlockState(BMBlocks.COPPER_PANEL1);
-    panelBlockState(BMBlocks.COPPER_PANEL2);
-    panelBlockState(BMBlocks.COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.EXPOSED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.EXPOSED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.EXPOSED_COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.WEATHERED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.WEATHERED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.WEATHERED_COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.OXIDIZED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.OXIDIZED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.OXIDIZED_COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.WAXED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.WAXED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.WAXED_COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.WAXED_EXPOSED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.WAXED_EXPOSED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.WAXED_EXPOSED_COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.WAXED_WEATHERED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.WAXED_WEATHERED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.WAXED_WEATHERED_COPPER_PANEL3);
-
-    panelBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_PANEL1);
-    panelBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_PANEL2);
-    panelBlockState(BMBlocks.WAXED_OXIDIZED_COPPER_PANEL3);
+    for (List<RegistryObject<Block>> list : BMBlocks.PANELS) for (RegistryObject<Block> block : list) panelBlockState(block);
 }
 
     //inputs manipulation
@@ -509,7 +62,7 @@ public class BMBlockStateProvider extends BlockStateProvider {
         assert block.getId() != null;
         RegistryObject<Block> wax = block;
         if (block.getId().getPath().contains("waxed_")){
-            block = BMSupGen.getDecoNonWaxed(block);
+            block = BMSupGen.getBMNonWaxed(block);
             assert block.getId() != null;
         }
         String blockId = BMSupGen.BlockIdFilter(block);
@@ -536,7 +89,7 @@ public class BMBlockStateProvider extends BlockStateProvider {
         assert block.getId() != null;
         RegistryObject<Block> wax = block;
         if (block.getId().getPath().contains("waxed_")){
-            block = BMSupGen.getDecoNonWaxed(block);
+            block = BMSupGen.getBMNonWaxed(block);
             assert block.getId() != null;
         }
         String blockId = BMSupGen.BlockIdFilter(block);
@@ -562,7 +115,7 @@ public class BMBlockStateProvider extends BlockStateProvider {
         assert block.getId() != null;
         RegistryObject<Block> wax = block;
         if (block.getId().getPath().contains("waxed_")){
-            block = BMSupGen.getDecoNonWaxed(block);
+            block = BMSupGen.getBMNonWaxed(block);
             assert block.getId() != null;
         }
         String blockId = BMSupGen.BlockIdFilter(block);
@@ -817,7 +370,7 @@ public class BMBlockStateProvider extends BlockStateProvider {
         assert block.getId() != null;
         RegistryObject<Block> wax = block;
         if (block.getId().getPath().contains("waxed_")){
-            block = BMSupGen.getDecoNonWaxed(block);
+            block = BMSupGen.getBMNonWaxed(block);
             assert block.getId() != null;
         }
         panelBlockInternal(wax.get(), wax.getId().toString(),

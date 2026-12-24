@@ -83,8 +83,6 @@ public class BMWeatheringCopperPanelBlock extends TemplatePanelBlock implements 
         return super.use(state, level, pos, entity, hand, hit);
     }
 
-
-
     @Override
     public BlockState getToolModifiedState(BlockState blockstate, UseOnContext context, ToolAction itemAbility, boolean simulate) {
         if(!this.WAXED) {

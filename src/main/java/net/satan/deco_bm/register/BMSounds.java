@@ -21,7 +21,7 @@ public static final DeferredRegister<SoundEvent> SOUND_EVENTS = DeferredRegister
 // sounds end here
 
 private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
-    return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(satans_deco_bm.MODID, name)));
+    return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, name)));
 }
 
 public static void register (IEventBus evenBus) {
