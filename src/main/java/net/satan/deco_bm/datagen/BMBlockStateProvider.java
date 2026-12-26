@@ -51,10 +51,21 @@ public class BMBlockStateProvider extends BlockStateProvider {
             }
         }
     }
+    vanillaBarsBlockState(BMBlocks.IRON_BARS0);
 
     //panels
     for (List<RegistryObject<Block>> list : BMBlocks.PANELS) for (RegistryObject<Block> block : list) panelBlockState(block);
 }
+
+    private void vanillaBarsBlockState(RegistryObject<Block> block) {
+    barsBlock(block.get(),
+            new ModelFile.ExistingModelFile(ResourceLocation.withDefaultNamespace("block/iron_bars_post"), this.bmBlockModels.existingFileHelper),
+            new ModelFile.ExistingModelFile(ResourceLocation.withDefaultNamespace("block/iron_bars_post_ends"), this.bmBlockModels.existingFileHelper),
+            new ModelFile.ExistingModelFile(ResourceLocation.withDefaultNamespace("block/iron_bars_side"), this.bmBlockModels.existingFileHelper),
+            new ModelFile.ExistingModelFile(ResourceLocation.withDefaultNamespace("block/iron_bars_side_alt"), this.bmBlockModels.existingFileHelper),
+            new ModelFile.ExistingModelFile(ResourceLocation.withDefaultNamespace("block/iron_bars_cap"), this.bmBlockModels.existingFileHelper),
+            new ModelFile.ExistingModelFile(ResourceLocation.withDefaultNamespace("block/iron_bars_cap_alt"), this.bmBlockModels.existingFileHelper));
+    }
 
     //inputs manipulation
 //default bars. Don't think much about textures. They're set in DecoBlockModProvider currently

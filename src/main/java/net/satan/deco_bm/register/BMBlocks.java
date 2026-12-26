@@ -1,5 +1,8 @@
 package net.satan.deco_bm.register;
 
+import net.minecraft.client.renderer.block.BlockModelShaper;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.client.resources.model.ModelResourceLocation;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -9,19 +12,22 @@ import net.minecraft.world.level.block.IronBarsBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.api.distmarker.OnlyIn;
+import net.minecraftforge.client.event.ModelEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
 import net.satan.deco_bm.block.*;
+import net.satan.deco_bm.block.entity.TemplateStainableBarsBlockEntityModel;
 import net.satan.deco_bm.block.util.BMWeatheringCopper;
 import net.satan.deco_bm.satans_deco_bm;
+import org.jetbrains.annotations.NotNull;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.function.Supplier;
 
 public class BMBlocks {
@@ -29,10 +35,16 @@ public class BMBlocks {
 
     protected record Variant(String suffix, Integer type) {}
 
+    //Blocks go here
+    public static final RegistryObject<Block> IRON_BARS0 = registerBlock("iron_bars0", () ->
+            new TemplateStainableBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS)));
+    //Blocks end here
+
     //bars
     // no 25, 29, 31, 32 (removed due to being crap)
-    // also note that the "" variation is to include vanilla iron_bars and make non-suffix (gold_bars for example)
+    // Also note that the "" variation is to include vanilla iron_bars and make non-suffix (gold_bars for example)
     // and so some stuff concerning them was made manually.
+    // Another note: iron_bars0 isn't included into it neither in BARS List of RegistryObject lists
     protected static final List<Variant> BARS_VARIANTS = List.of(
             new Variant("", null),   new Variant("1", null), //0, 1
             new Variant("2", null),  new Variant("3", 0), //2, 3
@@ -199,9 +211,6 @@ public class BMBlocks {
         }
     }
 
-    //Blocks go here
-
-    //Blocks end here
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
         registerBlockItem(name, toReturn);
@@ -227,4 +236,34 @@ public class BMBlocks {
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
     }
+
+    @OnlyIn(Dist.CLIENT)
+    @SubscribeEvent
+    public static void onModelBake(ModelEvent.ModifyBakingResult event) {
+        Map<ResourceLocation, BakedModel> modelRegistry = event.getModels();
+        IRON_BARS0.get().getStateDefinition()
+                .getPossibleStates()
+                .stream()
+                .map(state -> Optional.ofNullable( IRON_BARS0.getId())
+                        .map(rl -> new ModelResourceLocation(rl, BlockModelShaper.statePropertiesToString(state.getValues()))))
+                .flatMap(Optional::stream)
+                .forEach(location -> modelRegistry.put(location, new TemplateStainableBarsBlockEntityModel(modelRegistry.get(location))));
+    }
+
+    // supply methods
+
+    public static @NotNull List<Block> formBarsBlockList() {
+        List<Block> blocks = new ArrayList<>();
+        for (List<RegistryObject<Block>> list : BMBlocks.BARS) for (RegistryObject<Block> block : list)
+            if (!block.getId().getPath().equals("iron_bars")) blocks.add(block.get());
+            else blocks.add(IRON_BARS0.get());
+        return blocks;
+    }
+
+    public static @NotNull List<Block> formPanelBlockList() {
+        List<Block> blocks = new ArrayList<>();
+        for (List<RegistryObject<Block>> list : BMBlocks.PANELS) for (RegistryObject<Block> block : list) blocks.add(block.get());
+        return blocks;
+    }
+
 }

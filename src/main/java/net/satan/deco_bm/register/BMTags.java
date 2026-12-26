@@ -50,6 +50,9 @@ public class BMTags {
         public static final TagKey<Item> WAXED_WEATHERED_COPPER_PANELS = tag("panels/waxed_weathered_copper");
         public static final TagKey<Item> WAXED_OXIDIZED_COPPER_PANELS = tag("panels/waxed_oxidized_copper");
 
+        //as of now it mean to represent vanilla panes only as anything else wasn't tested.
+        public static final TagKey<Item> PANES_TO_STAIN_BARS = tag("panes_to_stain_bars");
+
         private static TagKey<Item> tag(String name) {return ItemTags.create(ResourceLocation.fromNamespaceAndPath(satans_deco_bm.MODID, name));}
 
 

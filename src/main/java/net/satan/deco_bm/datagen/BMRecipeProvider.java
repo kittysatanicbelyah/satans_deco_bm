@@ -34,7 +34,7 @@ public class BMRecipeProvider extends RecipeProvider implements IConditionBuilde
                     .replaceAll("[\\d_]", ""));
 
             if(i==0){
-                stonecutterTag(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), tag, 1, list.get(i).get());
+                stonecutterTag(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), tag, 1, list.get(0).get());
             } else {
                 barsMaking(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), list.get(i-1).get(), 1, list.get(0).get(), tag);
             }
@@ -51,7 +51,7 @@ public class BMRecipeProvider extends RecipeProvider implements IConditionBuilde
             if(i!=0) {
                 barsMaking(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), list.get(i - 1).get(), 1, list.get(0).get(), tag);
             } else {
-                stonecutterTag(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), tag, 1, list.get(i).get());
+                stonecutterTag(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), tag, 1, list.get(0).get());
             }
             if(list.get(i).getId().getPath().contains("waxed_")){
                 waxedMaking(recipe, RecipeCategory.DECORATIONS, list.get(i).get(), BMSupGen.getBMNonWaxed(list.get(i)).get(), list.get(0).get());

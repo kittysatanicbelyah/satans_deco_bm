@@ -8,6 +8,10 @@
     {
       "id": "#satans_deco_bm:panels",
       "required": false
+    },
+    {
+      "id": "#satans_deco_bm:bars",
+      "required": false
     }
   ]
 }

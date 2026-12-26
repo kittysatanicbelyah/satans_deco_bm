@@ -2,6 +2,7 @@ package net.satan.deco_bm.datagen.loot;
 
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -21,7 +22,7 @@ public class BMBlockLootTables extends BlockLootSubProvider {
         //loot tables go here
         for(List<RegistryObject<Block>> list : BMBlocks.BARS) for(RegistryObject<Block> block : list) if(!block.getId().getPath().equals("iron_bars")) this.dropSelf(block.get());
         for(List<RegistryObject<Block>> list : BMBlocks.PANELS) for(RegistryObject<Block> block : list) this.dropSelf(block.get());
-
+        this.dropOther(BMBlocks.IRON_BARS0.get(), Items.IRON_BARS);
         //loot tables end here
     }
 

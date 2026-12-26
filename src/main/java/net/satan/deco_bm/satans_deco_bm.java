@@ -29,12 +29,14 @@ public class satans_deco_bm {
         BMBlocks.register(modEventBus);
         BMItems.register(modEventBus);
         BMSounds.register(modEventBus);
+        BMBlockEntities.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
         // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);
+        MinecraftForge.EVENT_BUS.register(new EventListener());
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {

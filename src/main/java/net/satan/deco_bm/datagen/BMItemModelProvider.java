@@ -29,6 +29,7 @@ public class BMItemModelProvider extends ItemModelProvider {
                 else simpleBlockItem(block);
             }
         }
+        simpleIronBars(BMBlocks.IRON_BARS0);
 
             //panel
         for(List<RegistryObject<Block>> list : BMBlocks.PANELS) for(RegistryObject<Block> block : list) {
@@ -36,6 +37,13 @@ public class BMItemModelProvider extends ItemModelProvider {
             if(block.getId().getPath().contains("waxed_")) simpleBlockItemNoLWaxed(block);
             else simpleBlockItemNoL(block);
         }
+    }
+
+    private ItemModelBuilder simpleIronBars(RegistryObject<Block> block) {
+        assert block.getId() != null;
+        return withExistingParent(block.getId().getPath(),
+                ResourceLocation.withDefaultNamespace("item/generated"))
+                .texture("layer0", ResourceLocation.withDefaultNamespace("block/iron_bars"));
     }
 
     private ItemModelBuilder simpleBlockItem(RegistryObject<Block> block) {
