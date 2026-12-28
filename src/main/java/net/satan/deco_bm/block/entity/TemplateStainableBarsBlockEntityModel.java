@@ -43,12 +43,14 @@ public class TemplateStainableBarsBlockEntityModel extends BakedModelWrapper<Bak
         super(original);
     }
 
-    private List<BakedQuad> getGlassQuads(BlockState glassState, Direction side, RandomSource rand, RenderType renderType) {
+    private List<BakedQuad> getGlassQuads(BlockState glassState, Direction side, RandomSource rand, RenderType renderType,
+                                          BlockPos pos, Level level) {
         GlassKey key = new GlassKey(glassState, side, renderType);
         BakedModel model = DISPATCHER.getBlockModel(glassState);
+        ModelData modelData = model.getModelData(level, pos, glassState, ModelData.EMPTY);
         return glassCache.computeIfAbsent(key, k -> {
             List<BakedQuad> quads = new ArrayList<>();
-            model.getQuads(glassState, side, rand, ModelData.EMPTY, renderType).forEach(bakedQuad -> {
+            model.getQuads(glassState, side, rand, modelData, renderType).forEach(bakedQuad -> {
                // fightZfighting(bakedQuad);
                 quads.add(bakedQuad);
             });
@@ -61,7 +63,7 @@ public class TemplateStainableBarsBlockEntityModel extends BakedModelWrapper<Bak
     public List<BakedQuad> getQuads(@Nullable BlockState state, @Nullable Direction side, @NotNull RandomSource rand,
                                     @NotNull ModelData data, @Nullable RenderType renderType) {
         List<BakedQuad> quads = new ArrayList<>();
-        quads.addAll(originalModel.getQuads(state, side, rand, data, renderType));
+        quads.addAll(originalModel.getQuads(state, side, rand, data, RenderType.cutoutMipped()));
 
         if(state == null || state.getValue(IS_STAINED)) return quads;
 
@@ -69,9 +71,13 @@ public class TemplateStainableBarsBlockEntityModel extends BakedModelWrapper<Bak
         if (bars == null) return quads;
 
         BlockState windowState = bars.getPane();
-        RenderType glassRenderType = windowState.getBlock() instanceof StainedGlassPaneBlock ? RenderType.translucent() : renderType;
+        RenderType glassRenderType = windowState.getBlock() instanceof StainedGlassPaneBlock ? RenderType.translucent() : RenderType.cutoutMipped();
 
-        quads.addAll(getGlassQuads(windowState, side, rand, glassRenderType));
+        BlockPos pos = bars.getBlockPos();
+        Level level = bars.getLevel();
+        if(level == null) return quads;
+
+        quads.addAll(getGlassQuads(windowState, side, rand, glassRenderType, pos, level));
         return quads;
     }
 

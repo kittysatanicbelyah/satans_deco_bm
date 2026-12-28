@@ -2,15 +2,17 @@ package net.satan.deco_bm.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
@@ -25,10 +27,8 @@ import net.satan.deco_bm.register.BMTags;
 
 import org.jetbrains.annotations.Nullable;
 
-public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityBlock, BeaconBeamBlock {
+public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityBlock {
     public static final BooleanProperty IS_STAINED = BooleanProperty.create("is_stained");
-
-    private DyeColor color = DyeColor.WHITE;
 
     public TemplateStainableBarsBlock (Properties properties) {
         super(properties);
@@ -47,10 +47,31 @@ public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityB
     }
 
     @Override
+    public void onPlace(BlockState p_60566_, Level level, BlockPos pos, BlockState p_60569_, boolean p_60570_) {
+        level.scheduleTick(pos, this, 1);
+        super.onPlace(p_60566_, level, pos, p_60569_, p_60570_);
+    }
+
+    @Override
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource rand) {
+        level.scheduleTick(pos, this, 20);
+        if(state.getValue(IS_STAINED)){
+            if(level.getBlockEntity(pos) instanceof TemplateStainableBarsBlockEntity bars) {
+                if(bars.getPane().getProperties() != bars.getPane().getBlock().withPropertiesOf(state).getProperties()) {
+                    bars.setPane(bars.getPane().getBlock().withPropertiesOf(state));
+                    level.sendBlockUpdated(pos, state, state, 2);
+                }
+            }
+        }
+        super.tick(state, level, pos, rand);
+    }
+
+    @Override
     public BlockState updateShape(BlockState state, Direction facing, BlockState facingState, LevelAccessor level, BlockPos currentPos, BlockPos facingPos) {
         if (state.getBlock().equals(BMBlocks.IRON_BARS0.get()) && !state.getValue(IS_STAINED)) {
         level.setBlock(currentPos, Blocks.IRON_BARS.withPropertiesOf(state), 3);
         }
+
         if(state.getValue(IS_STAINED)){
             if(level.getBlockEntity(currentPos) instanceof TemplateStainableBarsBlockEntity bars){
                 BlockState state1 = super.updateShape(state, facing, facingState, level, currentPos, facingPos).setValue(WATERLOGGED, false);
@@ -64,8 +85,6 @@ public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityB
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player entity, InteractionHand hand, BlockHitResult hit) {
         if (!level.isClientSide) {
             if (level.getBlockEntity(pos) instanceof TemplateStainableBarsBlockEntity bars) {
-                bars.setPane(bars.getPane().getBlock().withPropertiesOf(state));
-
                 if (entity.getMainHandItem().is(BMTags.BMItems.PANES_TO_STAIN_BARS)) {
                     ItemStack item = entity.getMainHandItem();
                     if (Block.byItem(item.getItem()) instanceof IronBarsBlock) {
@@ -74,6 +93,10 @@ public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityB
                         } else level.setBlock(pos, state.setValue(IS_STAINED, true), 3);
 
                         bars.setPane(Block.byItem(item.getItem()).withPropertiesOf(state));
+                        level.sendBlockUpdated(pos, state, state, 2);
+
+                        if (!entity.isCreative())
+                            item.shrink(1);
                         return InteractionResult.SUCCESS;
                     }
 
@@ -81,6 +104,7 @@ public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityB
                     if(state.getValue(IS_STAINED)) {
                         level.addFreshEntity(paneToDrop(level, pos, bars.getPane().getBlock()));
                         level.setBlock(pos, state.setValue(IS_STAINED, false), 3);
+                        level.sendBlockUpdated(pos, state, state, 2);
                         return InteractionResult.SUCCESS;
                     }
                 }
@@ -104,16 +128,20 @@ public class TemplateStainableBarsBlock extends IronBarsBlock implements EntityB
         return RenderShape.MODEL;
     }
 
+    //NOTE: NEVER FUCKING FORGET TO SYNC SERVER AND CLINET AS THEY ARE IDIOTICALLY ILL DICKHEADS
+    @Nullable
     @Override
-    public DyeColor getColor() {
-        return this.color;
+    public float[] getBeaconColorMultiplier(BlockState state, LevelReader level, BlockPos pos, BlockPos beaconPos) {
+        if (level.getBlockEntity(pos) instanceof TemplateStainableBarsBlockEntity bars) {
+            if (bars.getPane().getBlock() instanceof BeaconBeamBlock beamBlock) {
+                return beamBlock.getColor().getTextureDiffuseColors();
+            }
+        }
+        return super.getBeaconColorMultiplier(state, level, pos, beaconPos);
     }
+
 
     //supply methods
-
-    public void setColor(DyeColor color){
-        this.color = color;
-    }
 
     public static ItemEntity paneToDrop(Level level, BlockPos pos, Block block) {
         Item item = block.asItem();
