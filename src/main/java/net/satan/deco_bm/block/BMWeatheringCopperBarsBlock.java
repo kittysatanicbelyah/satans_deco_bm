@@ -14,7 +14,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.IronBarsBlock;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.gameevent.GameEvent;
@@ -23,9 +23,10 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
 
+import net.satan.deco_bm.block.entity.TemplateStainableBarsBlockEntity;
 import net.satan.deco_bm.block.util.BMWeatheringCopper;
 
-public class BMWeatheringCopperBarsBlock extends IronBarsBlock implements BMWeatheringCopper {
+public class BMWeatheringCopperBarsBlock extends TemplateStainableBarsBlock implements BMWeatheringCopper {
     private final BMWeatheringCopper.WeatherState weatherState;
 
     public final boolean WAXED;
@@ -56,6 +57,10 @@ public class BMWeatheringCopperBarsBlock extends IronBarsBlock implements BMWeat
             ItemStack itemStack = entity.getMainHandItem();
             if (itemStack.is(Items.HONEYCOMB)) {
                 BMWeatheringCopper.getWaxed(state).map((blockState) -> {
+                    BlockState barsState = Blocks.GLASS_PANE.withPropertiesOf(blockState);
+                    if (level.getBlockEntity(pos) instanceof TemplateStainableBarsBlockEntity bars) {
+                    barsState = bars.getPane();
+                    }
                     if (entity instanceof ServerPlayer) {
                         CriteriaTriggers.ITEM_USED_ON_BLOCK.trigger((ServerPlayer) entity, pos, itemStack);
                     }
@@ -66,13 +71,18 @@ public class BMWeatheringCopperBarsBlock extends IronBarsBlock implements BMWeat
                     level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(entity, blockState));
                     level.playSound(entity, pos, SoundEvents.HONEYCOMB_WAX_ON, SoundSource.BLOCKS, 1.0F, 1.0F);
                     level.levelEvent(entity, 3003, pos, 0);
+
+                    if (level.getBlockEntity(pos) instanceof TemplateStainableBarsBlockEntity bars) {
+                        bars.setPane(barsState);
+                    }
                     return InteractionResult.sidedSuccess(level.isClientSide);
                 });
             }
         }
-        return InteractionResult.PASS;
+        return super.use(state, level, pos, entity, hand, hit);
     }
 
+    //transmission of pane happens in EventListener for this one btw
     @Override
     public BlockState getToolModifiedState(BlockState blockstate, UseOnContext context, ToolAction itemAbility, boolean simulate) {
         if(!this.WAXED) {

@@ -1,28 +1,19 @@
 package net.satan.deco_bm.register;
 
-import net.minecraft.client.renderer.block.BlockModelShaper;
-import net.minecraft.client.resources.model.BakedModel;
-import net.minecraft.client.resources.model.ModelResourceLocation;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.IronBarsBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.client.event.ModelEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
 import net.satan.deco_bm.block.*;
-import net.satan.deco_bm.block.entity.TemplateStainableBarsBlockEntityModel;
 import net.satan.deco_bm.block.util.BMWeatheringCopper;
 import net.satan.deco_bm.satans_deco_bm;
 import org.jetbrains.annotations.NotNull;
@@ -116,7 +107,7 @@ public class BMBlocks {
         for (Variant variant : BARS_VARIANTS) {
             String name = base + variant.suffix();
             if (!name.equals("iron_bars")) {
-                out.add(registerBlock(name, () -> variant.type() == null ? new IronBarsBlock(properties)
+                out.add(registerBlock(name, () -> variant.type() == null ? new TemplateStainableBarsBlock(properties)
                         : new ArchIronBarsBlock(properties, variant.type())));
             } else {
                 out.add(RegistryObject.create(ResourceLocation.withDefaultNamespace("iron_bars"),
@@ -237,19 +228,6 @@ public class BMBlocks {
         BLOCKS.register(eventBus);
     }
 
-    @OnlyIn(Dist.CLIENT)
-    @SubscribeEvent
-    public static void onModelBake(ModelEvent.ModifyBakingResult event) {
-        Map<ResourceLocation, BakedModel> modelRegistry = event.getModels();
-        IRON_BARS0.get().getStateDefinition()
-                .getPossibleStates()
-                .stream()
-                .map(state -> Optional.ofNullable( IRON_BARS0.getId())
-                        .map(rl -> new ModelResourceLocation(rl, BlockModelShaper.statePropertiesToString(state.getValues()))))
-                .flatMap(Optional::stream)
-                .forEach(location -> modelRegistry.put(location, new TemplateStainableBarsBlockEntityModel(modelRegistry.get(location))));
-    }
-
     // supply methods
 
     public static @NotNull List<Block> formBarsBlockList() {
@@ -257,6 +235,14 @@ public class BMBlocks {
         for (List<RegistryObject<Block>> list : BMBlocks.BARS) for (RegistryObject<Block> block : list)
             if (!block.getId().getPath().equals("iron_bars")) blocks.add(block.get());
             else blocks.add(IRON_BARS0.get());
+        return blocks;
+    }
+
+    public static @NotNull List<RegistryObject<Block>> formBarsBlockRegistryList() {
+        List<RegistryObject<Block>> blocks = new ArrayList<>();
+        for (List<RegistryObject<Block>> list : BMBlocks.BARS) for (RegistryObject<Block> block : list)
+            if (!block.getId().getPath().equals("iron_bars")) blocks.add(block);
+            else blocks.add(IRON_BARS0);
         return blocks;
     }
 

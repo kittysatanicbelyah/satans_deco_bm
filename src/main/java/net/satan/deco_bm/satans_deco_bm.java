@@ -1,7 +1,14 @@
 package net.satan.deco_bm;
 
 import com.mojang.logging.LogUtils;
+import net.minecraft.client.renderer.block.BlockModelShaper;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.client.resources.model.ModelResourceLocation;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.Block;
 import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.api.distmarker.OnlyIn;
+import net.minecraftforge.client.event.ModelEvent;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -10,8 +17,13 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.minecraftforge.registries.RegistryObject;
+import net.satan.deco_bm.block.entity.TemplateStainableBarsBlockEntityModel;
 import net.satan.deco_bm.register.*;
 import org.slf4j.Logger;
+
+import java.util.Map;
+import java.util.Optional;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(satans_deco_bm.MODID)
@@ -36,11 +48,9 @@ public class satans_deco_bm {
 
         // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);
-        MinecraftForge.EVENT_BUS.register(new EventListener());
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
-
     }
 
 
@@ -52,6 +62,21 @@ public class satans_deco_bm {
     // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
     @Mod.EventBusSubscriber(modid = MODID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static class ClientModEvents {
+
+        @OnlyIn(Dist.CLIENT)
+        @SubscribeEvent
+        public static void onModelBake(ModelEvent.ModifyBakingResult event) {
+            Map<ResourceLocation, BakedModel> modelRegistry = event.getModels();
+            for (RegistryObject<Block> block : BMBlocks.formBarsBlockRegistryList()) {
+                block.get().getStateDefinition()
+                        .getPossibleStates()
+                        .stream()
+                        .map(state -> Optional.ofNullable(block.getId())
+                                .map(rl -> new ModelResourceLocation(rl, BlockModelShaper.statePropertiesToString(state.getValues()))))
+                        .flatMap(Optional::stream)
+                        .forEach(location -> modelRegistry.put(location, new TemplateStainableBarsBlockEntityModel(modelRegistry.get(location))));
+            }
+        }
 
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {

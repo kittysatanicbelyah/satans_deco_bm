@@ -6,17 +6,17 @@ import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.level.block.IronBarsBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 import net.satan.deco_bm.block.util.BMBarsShapes;
 
-public class ArchIronBarsBlock extends IronBarsBlock {
+public class ArchIronBarsBlock extends TemplateStainableBarsBlock {
     public final int archVar;
     private final Object2IntMap<BlockState> stateToIndex = new Object2IntOpenHashMap<>();
     protected final VoxelShape[] archCollisionShapeByIndex;
+    protected final VoxelShape[] stainedCollisionShapeByIndex;
 
     public ArchIronBarsBlock (Properties properties, int archVariation) {
         super(properties);
@@ -25,11 +25,12 @@ public class ArchIronBarsBlock extends IronBarsBlock {
         : archVar==2 ? BMBarsShapes.makeReversedArch() : archVar==3 ? BMBarsShapes.makeReversedArchAlt()
         : archVar==4 ? BMBarsShapes.makeStraightHorizontalBars()
         : makeShapes(1,1, 16,16,16);
+        this.stainedCollisionShapeByIndex = makeShapes(1,1, 16,16,16);
     }
 
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter p_52358_, BlockPos p_52359_, CollisionContext p_52360_) {
-        return this.archCollisionShapeByIndex[this.getArchIndex(state)];
+        return state.getValue(IS_STAINED) ? super.getCollisionShape(state,p_52358_, p_52359_, p_52360_) : this.archCollisionShapeByIndex[this.getArchIndex(state)];
     }
 
     public static int indexFor(Direction p_52344_) {

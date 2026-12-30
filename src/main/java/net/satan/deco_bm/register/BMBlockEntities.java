@@ -1,5 +1,6 @@
 package net.satan.deco_bm.register;
 
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -19,8 +20,9 @@ public class BMBlockEntities {
             BLOCK_ENTITIES.register("template_stainable_bars_block_entity",
                     () -> {
                         return BlockEntityType.Builder.of(TemplateStainableBarsBlockEntity::new,
-                                //BMBlocks.BARS_BLOCKS.toArray(Block[]::new)
-                        BMBlocks.IRON_BARS0.get()).build(null);
+                          BMBlocks.formBarsBlockList().toArray(Block[]::new))
+                        //BMBlocks.IRON_BARS0.get())
+                                .build(null);
                     });
 
     public static void register (IEventBus eventBus) {

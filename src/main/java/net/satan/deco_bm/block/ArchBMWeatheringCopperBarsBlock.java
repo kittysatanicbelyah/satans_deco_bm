@@ -39,7 +39,7 @@ public class ArchBMWeatheringCopperBarsBlock extends BMWeatheringCopperBarsBlock
 
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter p_52358_, BlockPos p_52359_, CollisionContext p_52360_) {
-        return this.archCollisionShapeByIndex[this.getArchIndex(state)];
+        return state.getValue(IS_STAINED) ? super.getCollisionShape(state,p_52358_, p_52359_, p_52360_) : this.archCollisionShapeByIndex[this.getArchIndex(state)];
     }
 
     public static int indexFor(Direction p_52344_) {
