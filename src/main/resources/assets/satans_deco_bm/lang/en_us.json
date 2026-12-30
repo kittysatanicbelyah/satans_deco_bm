@@ -2,8 +2,8 @@
   "creativetab.bars_tab": "Satan's deco Bars",
   "creativetab.panels_tab": "Satan's deco Panels",
 
-  "sounds.satans_deco_bm.vitrage_export": "Dye Taken From Vitrage",
-  "sounds.satans_deco_bm.vitrage_import": "Vitrage Dyed",
+  "sounds.satans_deco_bm.glass_pane_export": "Glass Pane Taken Out",
+  "sounds.satans_deco_bm.glass_pane_import": "Glass Pane Inserted",
   "sounds.satans_deco_bm.panel_rotates": "Panel Rotates",
 
   "block.satans_deco_bm.iron_bars1": "O-shaped Iron Bars",

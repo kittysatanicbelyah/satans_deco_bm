@@ -15,8 +15,8 @@ public static final DeferredRegister<SoundEvent> SOUND_EVENTS = DeferredRegister
 //sounds go here
 
     public static final RegistryObject<SoundEvent> PANEL_ROTATES = registerSoundEvents("panel_rotates");
-    public static final RegistryObject<SoundEvent> VITRAGE_IMPORT = registerSoundEvents("vitrage_import");
-    public static final RegistryObject<SoundEvent> VITRAGE_EXPORT = registerSoundEvents("vitrage_export");
+    public static final RegistryObject<SoundEvent> VITRAGE_IMPORT = registerSoundEvents("glass_pane_import");
+    public static final RegistryObject<SoundEvent> VITRAGE_EXPORT = registerSoundEvents("glass_pane_export");
 
 // sounds end here
 

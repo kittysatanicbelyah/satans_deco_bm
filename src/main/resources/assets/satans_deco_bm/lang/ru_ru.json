@@ -2,8 +2,8 @@
   "creativetab.bars_tab": "Прутья Satan's deco",
   "creativetab.panels_tab": "Панели Satan's deco",
 
-  "sounds.satans_deco_bm.vitrage_export": "Краситель Извлечён из Витража",
-  "sounds.satans_deco_bm.vitrage_import": "Витраж Покрашен",
+  "sounds.satans_deco_bm.glass_pane_export": "Стеклянная Панель Извлечена",
+  "sounds.satans_deco_bm.glass_pane_import": "Стеклянная Панель Вставлена",
   "sounds.satans_deco_bm.panel_rotates": "Панель Вращается",
 
   "block.satans_deco_bm.iron_bars1": "O-образные Железные Прутья",

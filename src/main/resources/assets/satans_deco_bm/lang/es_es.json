@@ -2,8 +2,8 @@
   "creativetab.bars_tab": "Satan's deco Barrotes",
   "creativetab.panels_tab": "Satan's deco Paneles",
 
-  "sounds.satans_deco_bm.vitrage_export": "Tinte Extraído De Vidrieras",
-  "sounds.satans_deco_bm.vitrage_import": "Vidrieras Teñidas",
+  "sounds.satans_deco_bm.glass_pane_export": "Retirado el panel de vidrio.",
+  "sounds.satans_deco_bm.glass_pane_import": "Panel de vidrio insertado",
   "sounds.satans_deco_bm.panel_rotates": "Panel Girado",
 
   "block.satans_deco_bm.iron_bars1": "Barrotes de hierro en forma de O",

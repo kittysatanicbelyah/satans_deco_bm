@@ -13,6 +13,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockState;
@@ -172,6 +173,23 @@ public interface StainableCommon {
             BlockPos pos1 = pos.relative(d);
             satans_deco_bm.queueServerWork(1, () -> {
                 level.setBlockAndUpdate(pos1, Blocks.AIR.defaultBlockState());
+            });
+        }
+    }
+
+    static void noobServerClientBruteForce(LevelAccessor level, BlockPos pos){
+        Direction d = null;
+        for (Direction dir : Direction.values()) {
+            if(level.getBlockState(pos.relative(dir)).getBlock() == Blocks.AIR){
+                level.setBlock(pos.relative(dir), Blocks.STRUCTURE_VOID.defaultBlockState(), 3);
+                d = dir;
+                break;
+            }
+        }
+        if(d!=null) {
+            BlockPos pos1 = pos.relative(d);
+            satans_deco_bm.queueServerWork(1, () -> {
+                level.setBlock(pos1, Blocks.AIR.defaultBlockState(), 3);
             });
         }
 

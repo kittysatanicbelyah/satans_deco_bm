@@ -52,6 +52,7 @@ public class EventListener {
                     player.swing(hand);
 
                     barsEntity.setPane(glassState);
+                    StainableCommon.noobServerClientBruteForce(level, pos);
                     return true;
                 }
             }

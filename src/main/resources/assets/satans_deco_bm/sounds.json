@@ -8,8 +8,8 @@
     }
    ]
   },
-  "vitrage_import": {
-    "subtitle": "sounds.satans_deco_bm.vitrage_import",
+  "glass_pane_import": {
+    "subtitle": "sounds.satans_deco_bm.glass_pane_import",
     "sounds": [
       {
         "type": "event",
@@ -17,8 +17,8 @@
       }
     ]
   },
-  "vitrage_export": {
-    "subtitle": "sounds.satans_deco_bm.vitrage_export",
+  "glass_pane_export": {
+    "subtitle": "sounds.satans_deco_bm.glass_pane_export",
     "sounds": [
       {
         "type": "event",

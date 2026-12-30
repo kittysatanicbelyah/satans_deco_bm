@@ -2,8 +2,8 @@
   "creativetab.bars_tab": "Satan's deco Gitter",
   "creativetab.panels_tab": "Satan's deco Platte",
 
-  "sounds.satans_deco_bm.vitrage_export": "Farbstoff Aus Buntglass",
-  "sounds.satans_deco_bm.vitrage_import": "Buntglas Wurde Bemalt",
+  "sounds.satans_deco_bm.glass_pane_export": "Glasscheibe Entfernt",
+  "sounds.satans_deco_bm.glass_pane_import": "Glasscheibe Eingesetzt",
   "sounds.satans_deco_bm.panel_rotates": "Platte Dreht Sich",
 
   "block.satans_deco_bm.iron_bars1": "O-förmig Eisengitter",
