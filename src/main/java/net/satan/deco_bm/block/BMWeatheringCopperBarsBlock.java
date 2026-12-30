@@ -59,7 +59,7 @@ public class BMWeatheringCopperBarsBlock extends TemplateStainableBarsBlock impl
                 BMWeatheringCopper.getWaxed(state).map((blockState) -> {
                     BlockState barsState = Blocks.GLASS_PANE.withPropertiesOf(blockState);
                     if (level.getBlockEntity(pos) instanceof TemplateStainableBarsBlockEntity bars) {
-                    barsState = bars.getPane();
+                        barsState = bars.getPane();
                     }
                     if (entity instanceof ServerPlayer) {
                         CriteriaTriggers.ITEM_USED_ON_BLOCK.trigger((ServerPlayer) entity, pos, itemStack);

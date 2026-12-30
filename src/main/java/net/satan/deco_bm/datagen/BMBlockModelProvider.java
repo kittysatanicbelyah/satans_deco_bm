@@ -26,39 +26,6 @@ public class BMBlockModelProvider extends BlockModelProvider {
     protected void registerModels() {
      //blocks go here
             //bars
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS);
-       // barsNonstraightNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS1);
-      //  barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS2);
-      //  barsUNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS3);
-      //  barsVModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS4);
-      //  barsUModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS5);
-       // barsVModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS6);
-       // barsReverseUNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS7);
-       // barsReverseVModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS8);
-       // barsReverseUModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS9);
-       // barsReverseVModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS10);
-       // barsNonstraightNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS11);
-      //  barsUModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS13);
-       // barsReverseUModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS12);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS14);
-      //  barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS15);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS16);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS17);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS18);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS19);
-       // barsNonstraightNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS20);
-      //  barsNonstraightNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS21);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS22);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS23);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS24);
-      //  barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS26);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS27);
-       // barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS28);
-      //  barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS30);
-      //  barsModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS33);
-      //  barsNoCapModels(BMBlocks.WAXED_OXIDIZED_COPPER_BARS34);
-
-
         for(List<RegistryObject<Block>> list : BMBlocks.BARS) for (int i=0; i<list.size(); i++) {
             if (!list.get(i).getId().getPath().equals("iron_bars")) {
                 if (i == 1 || i == 11 || i == 20 || i == 21) {barsNonstraightNoCapModels(list.get(i));

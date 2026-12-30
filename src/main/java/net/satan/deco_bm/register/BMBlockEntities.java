@@ -20,7 +20,7 @@ public class BMBlockEntities {
             BLOCK_ENTITIES.register("template_stainable_bars_block_entity",
                     () -> {
                         return BlockEntityType.Builder.of(TemplateStainableBarsBlockEntity::new,
-                          BMBlocks.formBarsBlockList().toArray(Block[]::new))
+                          BMBlocks.formBlockList().toArray(Block[]::new))
                         //BMBlocks.IRON_BARS0.get())
                                 .build(null);
                     });

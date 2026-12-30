@@ -229,6 +229,19 @@ public class BMBlocks {
     }
 
     // supply methods
+    public static @NotNull List<Block> formBlockList() {
+        List<Block> blocks = new ArrayList<>();
+        blocks.addAll(formBarsBlockList());
+        blocks.addAll(formPanelBlockList());
+        return blocks;
+    }
+
+    public static @NotNull List<RegistryObject<Block>> formBlockRegistryList() {
+        List<RegistryObject<Block>> blocks = new ArrayList<>();
+        blocks.addAll(formBarsBlockRegistryList());
+        blocks.addAll(formPanelBlockRegistryList());
+        return blocks;
+    }
 
     public static @NotNull List<Block> formBarsBlockList() {
         List<Block> blocks = new ArrayList<>();
@@ -252,4 +265,9 @@ public class BMBlocks {
         return blocks;
     }
 
+    public static @NotNull List<RegistryObject<Block>> formPanelBlockRegistryList() {
+        List<RegistryObject<Block>> blocks = new ArrayList<>();
+        for (List<RegistryObject<Block>> list : BMBlocks.PANELS) blocks.addAll(list);
+        return blocks;
+    }
 }

@@ -8,13 +8,17 @@ import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CrossCollisionBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraftforge.client.model.data.ModelData;
 import net.minecraftforge.client.model.data.ModelProperty;
 
+import net.satan.deco_bm.block.TemplatePanelBlock;
+import net.satan.deco_bm.block.TemplateStainableBarsBlock;
 import net.satan.deco_bm.register.BMBlockEntities;
 import net.satan.deco_bm.satans_deco_bm;
 
@@ -26,7 +30,7 @@ public class TemplateStainableBarsBlockEntity extends BlockEntity {
     public static final ModelProperty<TemplateStainableBarsBlockEntity> STAINED_GLASS_BARS = new ModelProperty<>();
     private final ModelData modelData = ModelData.builder().with(STAINED_GLASS_BARS, this).build();
 
-    private static final BlockState DEFAULT_PANE = Blocks.GLASS_PANE.defaultBlockState();
+    private static final BlockState DEFAULT_PANE = Blocks.GLASS_PANE.defaultBlockState().setValue(BlockStateProperties.WATERLOGGED, false);
     private BlockState pane;
 
     //in case I or you would want to make this one a superclass
@@ -83,7 +87,12 @@ public class TemplateStainableBarsBlockEntity extends BlockEntity {
     }
 
     public void setPane(BlockState block){
-        if(block != null) this.pane = block;
+        if(block != null) {
+            if(block.getBlock() instanceof CrossCollisionBlock) block = block.setValue(BlockStateProperties.WATERLOGGED, false);
+            if(block.getBlock() instanceof TemplateStainableBarsBlock || block.getBlock() instanceof TemplatePanelBlock) block = block.setValue(TemplateStainableBarsBlock.IS_STAINED, false);
+
+            this.pane = block;
+        }
         else this.pane = DEFAULT_PANE;
         this.requestModelDataUpdate();
         this.setChanged();

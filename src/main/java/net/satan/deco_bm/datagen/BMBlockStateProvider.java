@@ -6,6 +6,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.PipeBlock;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 
 import net.minecraftforge.client.model.generators.*;
@@ -399,7 +400,7 @@ public class BMBlockStateProvider extends BlockStateProvider {
         private void panelBlock (Block block, ModelFile rot0, ModelFile rot1, ModelFile rot2, ModelFile rot3){
             getVariantBuilder(block).forAllStates(state -> {
                             int YRot = 0;
-                                if (state.getValue(TemplatePanelBlock.AXIS) == Direction.Axis.Z) YRot = 270;
+                                if (state.getValue(BlockStateProperties.HORIZONTAL_AXIS) == Direction.Axis.Z) YRot = 270;
                             ModelFile model = rot0;
                               if (state.getValue(TemplatePanelBlock.ROTATION) == 1) {model = rot1;}
                               if (state.getValue(TemplatePanelBlock.ROTATION) == 2) {model = rot2;}

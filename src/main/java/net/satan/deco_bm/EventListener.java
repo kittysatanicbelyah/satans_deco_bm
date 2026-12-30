@@ -21,6 +21,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
 import net.satan.deco_bm.block.entity.TemplateStainableBarsBlockEntity;
+import net.satan.deco_bm.block.util.StainableCommon;
 import net.satan.deco_bm.register.BMBlocks;
 import net.satan.deco_bm.register.BMTags;
 
@@ -77,7 +78,7 @@ public class EventListener {
                     newBars.setPane(pane);
                     BlockState state = level.getBlockState(pos);
                     level.sendBlockUpdated(pos, state, state, 3);
-                    level.updateNeighborsAt(pos, state.getBlock());
+                    StainableCommon.noobServerClientBruteForce(level, pos);
                 }
             });
         }
