@@ -33,7 +33,7 @@ _Note: if you know other issues like: missing textures, recipes, crashes, severe
 
 ![Check out!](https://raw.githubusercontent.com/kittysatanicbelyah/random_bu-shi_go/refs/heads/main/deco/decocheck.png)
 
-- Satan's deco: Curtainsanity - [Github](https://github.com/kittysatanicbelyah/satans_deco_ci); [Curseforge](https://www.curseforge.com/minecraft/mc-mods/satans-deco-curtainsanity); [Modrinth](https://modrinth.com/mod/satans-deco-bm).
+- Satan's deco: Curtainsanity - [Github](https://github.com/kittysatanicbelyah/satans_deco_ci); [Curseforge](https://www.curseforge.com/minecraft/mc-mods/satans-deco-curtainsanity); [Modrinth](https://modrinth.com/mod/satans-deco-ci).
 
 
 # Where Can I download mod?
