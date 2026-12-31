@@ -158,7 +158,7 @@ public class TemplatePanelBlock extends Block implements SimpleWaterloggedBlock,
 
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
-        return collisionShapes.get(state);
+        return state.getValue(IS_STAINED) ? shapes.get(state) : collisionShapes.get(state);
     }
 
     @Override
